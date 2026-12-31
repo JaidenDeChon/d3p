@@ -1,0 +1,4 @@
+[submodule "library-search"]
+	path = library-search
+	url = https://github.com/JaidenDeChon/d3p-library-search.git
+	branch = main
