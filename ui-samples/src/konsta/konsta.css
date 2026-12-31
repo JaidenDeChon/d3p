@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "konsta/vue/theme.css";
+@import "../shared/tokens.css" layer(base);
+@import "../shared/shell.css" layer(components);
+@source "./";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Konsta knows only light and dark, so its glass and its blue are pointed at our themes from outside. */
+:root { --color-primary: var(--acc); --color-ios-light-glass: var(--glass); --color-ios-dark-glass: var(--glass) }
+[data-finish=simple] .k-glass { backdrop-filter: none; box-shadow: none; border: var(--edge) }
+/* It sets touch-action and small type for phones. */
+.k-glass { touch-action: auto }
