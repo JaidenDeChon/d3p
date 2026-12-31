@@ -111,9 +111,9 @@ Pick something that shows the map file inside a web app. Say whether it can sear
 
 ### W-16 Find an inverter that fits
 
-About 89 mm of width is left beside the battery and a Mac mini.
+Jaiden chose [a small inverter in the case](decisions/hardware.md#hw-13-a-small-inverter-powers-the-mac-mini), and none that fits has been found yet. About 89 mm of width is left beside the battery and a Mac mini. If none fits, the choice goes back to Jaiden.
 
-- **Waits on:** nothing, though it only matters if [Q-3](open-questions.md#q-3-how-to-power-the-computer) goes that way
+- **Waits on:** nothing
 - **Done when:** one is found with its size, price and efficiency, or none exists
 
 ### W-17 Price a 2 TB drive and redo the total
@@ -125,7 +125,7 @@ About 89 mm of width is left beside the battery and a Mac mini.
 
 Jaiden leads this one ([PRD-6](decisions/product.md#prd-6-jaiden-designs-the-build-claude-assists)).
 
-- **Waits on:** [Q-3](open-questions.md#q-3-how-to-power-the-computer), [Q-5](open-questions.md#q-5-where-the-trackpad-goes), and Jaiden
+- **Waits on:** W-16, [Q-5](open-questions.md#q-5-where-the-trackpad-goes), and Jaiden
 
 ### W-19 Check prices again, then buy
 

@@ -17,7 +17,8 @@ Jaiden designs this part and Claude assists ([PRD-6](../decisions/product.md#prd
 
 Ask one at a time, in this order.
 
-1. [How to power the computer](../open-questions.md#q-3-how-to-power-the-computer)
-2. [How to handle the budget](../open-questions.md#q-4-how-to-handle-the-budget)
-3. [Where the trackpad goes](../open-questions.md#q-5-where-the-trackpad-goes)
-4. [How much solar](../open-questions.md#q-6-how-much-solar)
+1. [How to handle the budget](../open-questions.md#q-4-how-to-handle-the-budget)
+2. [Where the trackpad goes](../open-questions.md#q-5-where-the-trackpad-goes)
+3. [How much solar](../open-questions.md#q-6-how-much-solar)
+
+Also missing: an inverter that fits, for the power choice in [HW-13](../decisions/hardware.md#hw-13-a-small-inverter-powers-the-mac-mini). Finding one is [W-16](../work-items.md#w-16-find-an-inverter-that-fits).
