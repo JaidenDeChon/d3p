@@ -8,7 +8,7 @@ Jaiden's own app for reading an offline Wikipedia. Before Jaiden chose [a new ap
 
 - It reads the same `.zim` library files.
 - It has article pages, link previews, a sidebar and header, and a Command K search.
-- It is Vue, on Nuxt and shadcn-vue.
+- It is Vue, on Nuxt and shadcn-vue. The new app uses [Nuxt UI](../decisions/interface.md#ui-28-nuxt-ui-made-to-feel-like-swiftui), so parts taken from it need restyling.
 
 It opens one collection at a time, and has no chat, profiles or local model. How much to take from it is [Q-2](../open-questions.md#q-2-how-much-of-pretty-wiki-goes-into-the-new-app). The search work that goes beyond it is in `library-search/`.
 

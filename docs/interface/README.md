@@ -2,7 +2,7 @@
 
 The app: a full-screen web app in Vue for asking questions, reading the library and searching both.
 
-**Status, 2026-12-31:** the direction is decided. Four working samples of one chat exist. No app code yet. The next step is Jaiden's pick in [Q-1](../open-questions.md#q-1-which-chat-sample-to-build-on).
+**Status, 2026-12-31:** the direction is decided. Four working samples of one chat exist. No app code yet. The app will be built on Nuxt UI ([UI-28](../decisions/interface.md#ui-28-nuxt-ui-made-to-feel-like-swiftui)). The next step is the screens, [W-1](../work-items.md#w-1-finish-the-screens).
 
 | Page | What's in it |
 |---|---|

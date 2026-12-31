@@ -8,9 +8,9 @@ Each item says what it waits on. "Nothing" means it can start now.
 
 ### W-1 Finish the screens
 
-Draw every screen in the chosen look: ask, answer, article, library, search, link graph, favorites, profiles, themes, terminal and settings. Rough drafts exist outside this repo and don't match the latest decisions.
+Draw every screen on Nuxt UI with the SwiftUI feel ([UI-28](decisions/interface.md#ui-28-nuxt-ui-made-to-feel-like-swiftui)): ask, answer, article, library, search, link graph, favorites, profiles, themes, terminal and settings. Rough drafts exist outside this repo and don't match the latest decisions.
 
-- **Waits on:** [Q-1](open-questions.md#q-1-which-chat-sample-to-build-on)
+- **Waits on:** nothing
 - **Done when:** the screens match [the decisions](decisions/interface.md) and Jaiden approves them
 
 ### W-2 Look at the samples in a real browser

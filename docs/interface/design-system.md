@@ -1,8 +1,8 @@
 # Design system
 
-Researched 2026-12-31. The choice is [Q-1](../open-questions.md#q-1-which-chat-sample-to-build-on).
+Researched 2026-12-31. **Jaiden chose Nuxt UI**, restyled to look and feel like SwiftUI ([UI-28](../decisions/interface.md#ui-28-nuxt-ui-made-to-feel-like-swiftui)).
 
-Claude's view is that a ready-made set of parts is good enough. The other glass kits found are mostly about bending light, or too small and new to rely on.
+The other glass kits found are mostly about bending light, or too small and new to rely on.
 
 ## The four samples
 
@@ -12,7 +12,7 @@ One chat made four ways, in [`ui-samples/`](../../ui-samples/README.md). All fou
 |---|---|---|
 | shadcn-vue, with AI Elements Vue | Easy to restyle. The parts we'd take from Pretty Wiki already use it. | Its search only matches plain text, so ours replaces the matching |
 | From scratch | Cleanest and smallest | Every part is ours to maintain |
-| Nuxt UI | Most complete chat and search parts | Largest file. Hides answer buttons until the mouse is over them. Gets icons from the internet unless they're packed in. |
+| Nuxt UI | Most complete chat and search parts | Largest file. The app has to show the answer buttons all the time, since Nuxt UI hides them until the mouse is over them, and pack the icons in, since it gets them from the internet. |
 | Konsta UI | Closest to Apple's glass with no work | Made for phones, with no search palette. Its pop-up lacked keyboard and screen reader support, which had to be added. |
 
 **What was checked:** all four pass 34 scripted checks, which press every part and scan for accessibility problems. The lowest text contrast is 5.95 to 1, and 7.42 to 1 in the high contrast themes.

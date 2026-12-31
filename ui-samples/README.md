@@ -1,6 +1,6 @@
 # UI samples
 
-One offline chat made four ways, to compare design systems. **This is not the app,** and the app shouldn't grow out of it. The comparison is in [Design system](../docs/interface/design-system.md), and the choice is [Q-1](../docs/open-questions.md#q-1-which-chat-sample-to-build-on).
+One offline chat made four ways, to compare design systems. **This is not the app,** and the app shouldn't grow out of it. Jaiden chose Nuxt UI ([UI-28](../docs/decisions/interface.md#ui-28-nuxt-ui-made-to-feel-like-swiftui)). The comparison is in [Design system](../docs/interface/design-system.md).
 
 | Name | Made with |
 |---|---|
@@ -13,7 +13,7 @@ Each has an ongoing chat with sources, quick replies, copy, play, Command K sear
 
 ```sh
 npm ci --ignore-scripts
-SAMPLE=shadcn npm run dev      # then open /shadcn.html
+SAMPLE=nuxt npm run dev        # then open /nuxt.html
 npm run build                  # all four, each as one file in dist/
 npm test                       # after a build
 ```

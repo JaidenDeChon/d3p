@@ -4,7 +4,6 @@ Each one waits for Jaiden. **Our pick** is Claude's and decides nothing. Ask one
 
 | Id | Question | Holds up |
 |---|---|---|
-| [Q-1](#q-1-which-chat-sample-to-build-on) | Which chat sample to build on? | The screens, then the app |
 | [Q-2](#q-2-how-much-of-pretty-wiki-goes-into-the-new-app) | How much of Pretty Wiki goes into the new app? | Setting up the app |
 | [Q-3](#q-3-how-to-power-the-computer) | How to power the computer? | Which computer, battery size, budget |
 | [Q-4](#q-4-how-to-handle-the-budget) | How to handle the budget? | Any purchase |
@@ -14,17 +13,6 @@ Each one waits for Jaiden. **Our pick** is Claude's and decides nothing. Ask one
 | [Q-8](#q-8-keep-the-four-bundles-with-no-stated-source) | Keep the four bundles with no stated source? | Nothing |
 | [Q-9](#q-9-which-license-for-this-repo) | Which license for this repo? | Anyone else legally using the code |
 | [Q-11](#q-11-what-to-do-about-wikihow) | What to do about wikiHow? | Nothing |
-
-## Q-1 Which chat sample to build on
-
-The same chat was made four ways in [`ui-samples/`](../ui-samples/README.md).
-
-1. **shadcn-vue:** easy to restyle, and its parts live in our own code. Its search box needed its matching replaced.
-2. **From scratch:** the cleanest and smallest. Every part is ours to maintain.
-3. **Nuxt UI:** the most ready-made chat and search parts. The largest file, and it hides answer buttons until the mouse is over them.
-4. **Konsta UI:** the closest to Apple's glass with no work. Made for phones, and its pop-up lacked keyboard and screen reader support.
-
-**Our pick:** shadcn-vue with our own clean glass look. More in [Design system](interface/design-system.md).
 
 ## Q-2 How much of Pretty Wiki goes into the new app
 
@@ -123,4 +111,5 @@ Jaiden wanted it once there's a bigger drive ([LIB-6](decisions/library.md#lib-6
 
 Ids that are no longer open, so they aren't used again. Write each as `- **Q-1**, what it asked: where the answer went.`
 
+- **Q-1**, which chat sample to build on: Nuxt UI, [UI-28](decisions/interface.md#ui-28-nuxt-ui-made-to-feel-like-swiftui).
 - **Q-10**, whether `library-search` should stay private: it is public.

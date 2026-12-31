@@ -193,3 +193,13 @@ Jaiden is open to making one and hasn't decided to.
 - **Basis:** Jaiden's words
 
 > "if we do make one, [...] I would probably commit to that as its own project too."
+
+## UI-28 Nuxt UI, made to feel like SwiftUI
+
+The app is built on Nuxt UI. A very detailed pass then makes all of it look and feel like a modern SwiftUI interface: light and shadow next to borders for depth, gradients, transparency, and a subtle dip when something is touched.
+
+**Our reading, not Jaiden's words:** the screen [has no touch](hardware.md#hw-10-a-matte-screen-in-the-lid-without-touch), so the dip also answers a click or a key press. The [simple look](#ui-10-a-simple-look-that-turns-itself-on) and reduced motion still apply.
+
+- **Basis:** Jaiden's choice among four samples. Claude had suggested shadcn-vue.
+
+> "NuxtUI is def the strongest starting point here. We'll integrate a very detailed pass to get the entire thing looking and feeling just like modern SwiftUI interfaces. They do some cool things with border-adjacent light and shadow that give elements a lot of depth, especially when paired with gradients, transparencies, and effects on the elements when they're touched like a subtle dip as if they go inside the screen from the impact of the touch"
