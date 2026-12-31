@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+@import "../shared/tokens.css" layer(base);
+@import "../shared/shell.css" layer(components);
+@source "./";
+
+/* Nuxt UI is themed by pointing its own variables at our six themes. */
+:root, .light, .dark {
+  --font-sans: var(--font); --ui-radius: .5rem;
+  --ui-primary: var(--acc);
+  --ui-bg: var(--bg); --ui-bg-muted: var(--solid); --ui-bg-elevated: var(--tint); --ui-bg-accented: var(--tint); --ui-bg-inverted: var(--ink);
+  --ui-text: var(--ink); --ui-text-highlighted: var(--ink); --ui-text-toned: var(--ink); --ui-text-muted: var(--mute); --ui-text-dimmed: var(--mute); --ui-text-inverted: var(--acc-ink);
+  --ui-border: var(--line); --ui-border-muted: var(--line); --ui-border-accented: var(--line);
+}

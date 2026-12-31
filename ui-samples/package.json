@@ -1,0 +1,36 @@
+{
+  "name": "ui-samples",
+  "private": true,
+  "type": "module",
+  "description": "One offline chat made four ways, to compare. Not the app.",
+  "scripts": {
+    "dev": "vite",
+    "build": "SAMPLE=own vite build && SAMPLE=shadcn vite build && SAMPLE=nuxt vite build && SAMPLE=konsta vite build",
+    "test": "node tests/drive.mjs own && node tests/drive.mjs shadcn && node tests/drive.mjs nuxt && node tests/drive.mjs konsta && python3 tests/contrast.py",
+    "icons": "node scripts/pick-icons.mjs"
+  },
+  "dependencies": {
+    "@iconify/vue": "^5.0.6",
+    "@lucide/vue": "^1.98.0",
+    "@nuxt/ui": "^4.13.3",
+    "@vueuse/core": "^15.1.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "konsta": "^5.6.0",
+    "reka-ui": "^2.13.2",
+    "tailwind-merge": "^3.7.3",
+    "tailwindcss": "^4.3.5",
+    "tw-animate-css": "^1.5.0",
+    "vue": "^3.5.48"
+  },
+  "devDependencies": {
+    "@iconify-json/lucide": "^1.2.171",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "axe-core": "^4.14.1",
+    "jsdom": "^31.3.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}

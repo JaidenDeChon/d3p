@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "../shared/tokens.css" layer(base);
+@import "../shared/shell.css" layer(components);
+@source "./";
+@source "../../vendor";
+@custom-variant dark (&:is(.dark *));
+@custom-variant is-user (&:is(.is-user *));
+
+/* The usual shadcn names, pointed at our six themes. */
+@theme inline {
+  --font-sans: var(--font);
+  --color-background: var(--bg); --color-foreground: var(--ink);
+  --color-popover: var(--solid); --color-popover-foreground: var(--ink);
+  --color-primary: var(--acc); --color-primary-foreground: var(--acc-ink);
+  --color-secondary: var(--tint); --color-secondary-foreground: var(--ink);
+  --color-muted: var(--tint); --color-muted-foreground: var(--mute);
+  --color-accent: var(--tint); --color-accent-foreground: var(--ink);
+  --color-destructive: var(--warn); --color-border: var(--line); --color-input: var(--line); --color-ring: var(--acc);
+}
+@layer base { *, ::before, ::after { border-color: var(--line) } button:not(:disabled) { cursor: pointer } }

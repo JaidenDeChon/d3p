@@ -1,0 +1,25 @@
+# Interface
+
+The app: a full-screen web app in Vue for asking questions, reading the library and searching both.
+
+**Status, 2026-12-31:** the direction is decided. Four working samples of one chat exist. No app code yet. The app will be built on Nuxt UI ([UI-28](../decisions/interface.md#ui-28-nuxt-ui-made-to-feel-like-swiftui)). The next step is the screens, [W-1](../work-items.md#w-1-finish-the-screens).
+
+| Page | What's in it |
+|---|---|
+| [Interface decisions](../decisions/interface.md) | What Jaiden decided |
+| [Interface proposals](../proposals.md#interface) | What Claude suggested on top |
+| [Design system](design-system.md) | BuilderKit, Apple's guidelines, and the four samples compared |
+| [Software compared](software-compared.md) | Pretty Wiki, and other offline AI apps |
+| [Models](../models.md) | What runs behind it |
+| [`ui-samples/`](../../ui-samples/README.md) | The samples' code |
+
+## What the screens have to cover
+
+A reading aid. The decisions behind each part are linked.
+
+- **Home:** the ask box and quick starts ([UI-4](../decisions/interface.md#ui-4-a-sidebar-and-an-ask-box-that-is-ready), [UI-22](../decisions/interface.md#ui-22-quick-starts-on-the-home-screen))
+- **Answer:** sources, diagrams, quick replies, copy, play ([UI-7](../decisions/interface.md#ui-7-answers-show-their-sources), [UI-6](../decisions/interface.md#ui-6-it-can-make-diagrams), [UI-26](../decisions/interface.md#ui-26-quick-replies-copy-and-play-under-the-newest-answer))
+- **Library:** shelves, one search, reading, link graph ([UI-13](../decisions/interface.md#ui-13-people-can-read-the-whole-library-themselves) to [UI-15](../decisions/interface.md#ui-15-one-search-and-shelves))
+- **Search:** Command K ([UI-12](../decisions/interface.md#ui-12-a-dynamic-search))
+- **Around it all:** sidebar, favorites, profiles, footer, terminal, themes ([UI-16](../decisions/interface.md#ui-16-favorites-with-folders-and-past-chats) to [UI-21](../decisions/interface.md#ui-21-a-terminal-for-advanced-users))
+- **Everywhere:** few words, and usable by anybody ([UI-8](../decisions/interface.md#ui-8-as-few-words-as-possible), [UI-23](../decisions/interface.md#ui-23-accessibility-is-a-main-focus))
