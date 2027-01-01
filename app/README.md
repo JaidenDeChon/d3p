@@ -25,6 +25,8 @@ Then open <http://localhost:4320>. For answers, also run a model with a llama.cp
 
 To work on it, run `npm run serve:watch` and `npm run dev` side by side, and open the address `dev` prints.
 
+To look at it without a library or a model, run `npm run build && npm run sample`. It opens on a small made-up library, and the model's answers are scripted.
+
 ## Where things are
 
 | Folder | What's in it |
@@ -34,6 +36,7 @@ To work on it, run `npm run serve:watch` and `npm run dev` side by side, and ope
 | `src/` | The screens. `deck.ts` holds where the person is, `talk.ts` the open chat, `press.ts` the glow and the bounce. |
 | `src/styles/` | `tokens.css` has the six themes, `depth.css` the glass and light, `deck.css` the layout |
 | `tests/` | Runs the whole app on a tiny library and a stand-in model |
+| `tests/sample/` | A made-up library and a scripted model, for looking at the app without the real ones |
 
 ## Check it
 
@@ -44,6 +47,8 @@ npm run icons    # after using a new icon, so it is packed in
 ```
 
 The tests press everything in a browser without a screen, which can't judge how things look. They also scan each screen for accessibility problems, and fail if something you can press doesn't glow and sink.
+
+Pictures of the main screens are taken on GitHub for each pull request that changes the app, and put in its description. To add a screen, give it a name in `tests/sample/screens.js` and a route in `.github/ui-screenshots.json`.
 
 ## Good to know
 

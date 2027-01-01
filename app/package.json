@@ -9,6 +9,7 @@
     "serve:watch": "node --watch --disable-warning=ExperimentalWarning server/main.ts",
     "build": "vite build",
     "start": "npm run build && npm run serve",
+    "sample": "node --disable-warning=ExperimentalWarning tests/sample/serve.ts",
     "types": "vue-tsc --noEmit",
     "test": "node --disable-warning=ExperimentalWarning --test 'tests/*.test.ts'",
     "icons": "node scripts/pick-icons.mjs"

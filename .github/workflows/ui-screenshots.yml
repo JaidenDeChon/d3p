@@ -1,0 +1,64 @@
+# Before and after screenshots on every pull request that changes the app, posted into its description.
+# The steps live in JaidenDeChon/PR-audits-and-workflows (ui-screenshots/). The screens are in .github/ui-screenshots.json,
+# and how each one is opened is in app/tests/sample/screens.js. It runs on the sample library, with no real model.
+name: UI screenshots
+
+on:
+  pull_request:
+    # labeled: adding the needs-screenshots label takes them again, without a push.
+    types: [opened, synchronize, reopened, ready_for_review, labeled]
+    paths:
+      - "app/**"
+      - ".github/ui-screenshots.json"
+      - ".github/workflows/ui-screenshots.yml"
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: PR number to screenshot
+        required: true
+
+permissions:
+  contents: write # pushes the images to the ui-screenshots branch
+  pull-requests: write # writes the description and the ready label
+  issues: write # the ready comment and label
+  checks: read
+  statuses: read
+
+concurrency:
+  group: ui-screenshots-${{ github.event.pull_request.number || inputs.pr }}
+  cancel-in-progress: true
+
+jobs:
+  screenshots:
+    name: UI screenshots
+    # Skip drafts and bot PRs (Dependabot can't write the description).
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.pull_request.draft == false && github.event.pull_request.user.type != 'Bot' &&
+       github.event.pull_request.head.repo.full_name == github.repository &&
+       (github.event.action != 'labeled' || github.event.label.name == 'needs-screenshots'))
+    # Playwright's Chromium doesn't support Ubuntu 26.04 yet.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.head.sha || format('refs/pull/{0}/head', inputs.pr) }}
+          fetch-depth: 0
+      - uses: JaidenDeChon/PR-audits-and-workflows/ui-screenshots@main
+        with:
+          pr: ${{ inputs.pr }}
+          mode: build
+          # The app answers here. Its pages don't exist yet on a base commit from before the app, and count as new.
+          ready_path: /api/device
+          install_command: >-
+            if [ -d app ]; then
+            git submodule update --init library-search
+            && (cd library-search && npm install --no-package-lock --no-audit --no-fund)
+            && (cd app && npm ci --no-audit --no-fund);
+            fi
+          build_command: if [ -d app ]; then cd app && npm run build; fi
+          start_command: >-
+            if [ -d app ]; then cd app && npm run sample; else
+            node -e "require('http').createServer((ask, reply) => { reply.statusCode = ask.url.startsWith('/api/') ? 200 : 404; reply.end('No app yet') }).listen(process.env.PORT, '127.0.0.1')";
+            fi

@@ -1,0 +1,36 @@
+{
+  "viewports": [
+    { "name": "desktop", "width": 1280, "height": 800 },
+    { "name": "phone", "width": 390, "height": 844, "mobile": true, "scale": 2 }
+  ],
+  "themes": [
+    { "name": "light", "color_scheme": "light", "local_storage": { "settings": "{\"finish\":\"glass\"}" } },
+    { "name": "dark", "color_scheme": "dark", "local_storage": { "settings": "{\"finish\":\"glass\"}" } }
+  ],
+  "fixed_time": "2027-01-01T17:00:00Z",
+  "full_page": false,
+  "routes": [
+    { "name": "Home", "path": "/?screen=home" },
+    { "name": "Answer", "path": "/?screen=answer" },
+    { "name": "Page", "path": "/?screen=page" },
+    { "name": "Library", "path": "/?screen=library" },
+    { "name": "Search", "path": "/?screen=search" },
+    { "name": "Linked pages", "path": "/?screen=links", "viewports": ["desktop"] },
+    { "name": "Pressed on its left edge", "path": "/?screen=pressed", "viewports": ["desktop"] },
+    { "name": "Shelf", "path": "/?screen=shelf", "viewports": ["desktop"], "themes": ["light"] },
+    { "name": "Collection", "path": "/?screen=collection", "viewports": ["desktop"], "themes": ["light"] },
+    { "name": "Favorites", "path": "/?screen=favorites", "themes": ["light"] },
+    { "name": "Opened at the cited words", "path": "/?screen=cited", "viewports": ["desktop"], "themes": ["light"] },
+    { "name": "Not in the library", "path": "/?screen=not-found", "viewports": ["phone"], "themes": ["light"] },
+    { "name": "Sidebar", "path": "/?screen=sidebar", "viewports": ["phone"], "themes": ["light"] },
+    { "name": "People", "path": "/?screen=people", "viewports": ["desktop"], "themes": ["light"] },
+    { "name": "PIN", "path": "/?screen=pin", "viewports": ["phone"], "themes": ["dark"] },
+    { "name": "Themes", "path": "/?screen=themes", "viewports": ["desktop"], "themes": ["dark"] },
+    { "name": "Simple look", "path": "/?screen=simple", "viewports": ["desktop"], "themes": ["light"] },
+    { "name": "Sepia", "path": "/?screen=sepia", "viewports": ["desktop"], "themes": ["light"] },
+    { "name": "OLED", "path": "/?screen=oled", "viewports": ["phone"], "themes": ["dark"] },
+    { "name": "High contrast light", "path": "/?screen=contrast-light", "viewports": ["desktop"], "themes": ["light"] },
+    { "name": "High contrast dark", "path": "/?screen=contrast-dark", "viewports": ["desktop"], "themes": ["dark"] },
+    { "name": "Text at 200%", "path": "/?screen=big-text", "viewports": ["desktop"], "themes": ["light"] }
+  ]
+}
