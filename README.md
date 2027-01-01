@@ -13,7 +13,7 @@ Digital doomsday prep: local AI models, Wikipedia and a reference library, all i
 Clone it with its submodule:
 
 ```sh
-git clone --recurse-submodules https://github.com/JaidenDeChon/d3p.git
+git clone --recurse-submodules https://github.com/JaidenDeChon/ddp.git
 ```
 
 Already cloned? Run `git submodule update --init`.
