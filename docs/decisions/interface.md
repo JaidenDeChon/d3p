@@ -211,7 +211,9 @@ Every interactive item gets both by default, menu items included, so nobody has 
 - **Glow:** a soft light under the pointer or finger. It stays on that item and off the rest of the menu, and clears when the finger lifts.
 - **Sink:** a press pushes the item into the screen, away from the person, and never out toward them. The bounce is a real spring, so pressing the left edge feels different from pressing the right.
 
-How strong each one is isn't settled. Jaiden is still adjusting the look.
+**Links made of words are the exception.** Breadcrumbs and links in an article change to the link color with an underline and sink a little. They get no glow and no gray behind them.
+
+How strong each one is was settled with the rest of the look ([UI-30](#ui-30-the-look-is-approved)).
 
 **Our reading, not Jaiden's words:** text boxes glow but don't sink, so the cursor stays still. The [simple look](#ui-10-a-simple-look-that-turns-itself-on) and reduced motion still apply.
 
@@ -220,3 +222,53 @@ How strong each one is isn't settled. Jaiden is still adjusting the look.
 > "The glow and bounce should apply to menu items since they're interactive. Let's make this a quality of interactive items going forward so I don't have to keep specifying in the future"
 
 > "If it were real, it wouldn't push back against the force of my finger, it would sink into the screen"
+
+> "LEt's take that hover gray off of it but leave what you did for the colors otherwise. Same for any link"
+
+## UI-30 The look is approved
+
+The app is built with the look of the last samples page. Its parts are UI-31 to UI-35, and where the numbers come from is in [The look](../interface/look.md).
+
+- **Basis:** a yes to a suggestion. Asked "Should I build the app with the look on Chat samples?", Jaiden answered "Build it".
+
+## UI-31 Light behaves as it would on a real surface
+
+Nothing pressed looks dented. Light and shadow fit the angle a part is tilted to. A place to type inside a floating panel is flat and muted, while the panel keeps its depth.
+
+- **Basis:** Jaiden's idea
+
+> "we need to mimic the true behavior of light more convincingly"
+
+> "fields within a 3D container should not also be 3D. Instead they should receive a muted sort of color treatment so that they're still recognizeable as input fields."
+
+## UI-32 One padding everywhere
+
+The gap between the ask box's edge and its send button sets the gap in menus, search, the footer and the home buttons. Buttons with words get more room. An icon on a color sits in a circle.
+
+- **Basis:** Jaiden's idea
+
+> "Paddings used need to match the padding between the Ask anything field's outer edge and send button."
+
+## UI-33 The header
+
+Half see-through like the header in iOS Messages. The way here as breadcrumbs, ending in the page's title in bold. Search in the middle, and wide. A sun or moon for the themes. The search shortcut fits the computer's own keyboard.
+
+- **Basis:** Jaiden's idea
+
+> "we should have breadcrumbs inside the global header leading up to the page title, emboldened"
+
+## UI-34 Library cards catch light softly
+
+Much less than buttons do. They sit in the middle of the Library page, top to bottom.
+
+- **Basis:** Jaiden's idea, toned down after seeing it
+
+> "Let's make the 3d effects we added to the cards more subtle. It's too strong and is just jarring."
+
+## UI-35 Each shelf's page fits what is on it
+
+A page that is only a list of links isn't enough. What fits has to come from the real files.
+
+- **Basis:** Jaiden's idea
+
+> "I would expect it to be more dynamic based on what we have in the library, but I understand you can't do that too well without actually having said library to dissect"

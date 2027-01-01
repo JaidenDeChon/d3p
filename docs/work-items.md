@@ -6,47 +6,39 @@ Each item says what it waits on. "Nothing" means it can start now.
 
 ## Interface
 
-### W-1 Finish the screens
+### W-2 Look at the app in a real browser
 
-Draw every screen on Nuxt UI with the SwiftUI feel ([UI-28](decisions/interface.md#ui-28-nuxt-ui-made-to-feel-like-swiftui)): ask, answer, article, library, search, link graph, favorites, profiles, themes, terminal and settings. Rough drafts exist outside this repo and don't match the latest decisions.
-
-- **Waits on:** nothing
-- **Done when:** the screens match [the decisions](decisions/interface.md) and Jaiden approves them
-
-### W-2 Look at the samples in a real browser
-
-Dark themes, the simple look, 200% text, small screens and reading aloud have only been checked by script.
+It has only been checked by script. Look at the glass and blur, the light on a pressed button, every theme, the simple look, 200% text, small screens and reading aloud.
 
 - **Waits on:** nothing
 - **Done when:** each has been seen, and problems are fixed or listed
 
-### W-3 Set up the app
-
-- **Waits on:** W-1, [Q-2](open-questions.md#q-2-how-much-of-pretty-wiki-goes-into-the-new-app)
-- **Done when:** it opens full screen, offline, with the sidebar and ask box
-
 ### W-4 Ask, answer and show sources
 
-Connect the app to a local model and to `library-search`.
+Built, and tested with a stand-in for the model. What's left is a real one, and [diagrams](decisions/interface.md#ui-6-it-can-make-diagrams).
 
-- **Waits on:** W-3
+- **Waits on:** a computer that can run a model
 - **Done when:** a question gets an answer, each source opens at the passage, and a question the library can't answer says so
 
 ### W-5 Read, browse and search the library
 
-`library-search` only gives a page to open for Wikipedia sources so far. The other collections need links too.
+Built for every collection: shelves, titles by letter, one search, and pages cleaned for reading. PDFs open in the browser's own reader. PhET simulations say they can't be shown yet. What's left is trying each real collection, and giving each shelf [a page that fits it](decisions/interface.md#ui-35-each-shelfs-page-fits-what-is-on-it).
 
-- **Waits on:** W-3
+- **Waits on:** a computer that has the files
 - **Done when:** every kind of file in the library opens, or is marked as not readable, and one search covers them all
 
 ### W-6 Link graph
 
-- **Waits on:** W-5, W-11
+One and two steps out are built, read from the open page's own links. Links that lead to it from other pages need the link index.
+
+- **Waits on:** W-11
 - **Done when:** one and two steps out draw quickly on the full Wikipedia
 
-### W-7 Profiles, favorites, themes, footer and terminal
+### W-7 The terminal, and private chats
 
-- **Waits on:** W-3
+Profiles, PINs, favorites, themes and the footer are built. The terminal is left out until it can't be used to get around a PIN, and a locked person's chats aren't encrypted yet ([P-10](proposals.md#p-10-the-terminal-cant-get-around-a-pin)).
+
+- **Waits on:** Jaiden's answer to P-10
 - **Done when:** each matches its decision, and the PIN and terminal don't undo each other
 
 ## Models
@@ -123,6 +115,8 @@ Its maker publishes no size, and older units shut off too early for a full pack.
 
 Ids that are done, so they aren't used again. Write each as `- **W-1**, what it was: where the result is.`
 
+- **W-1**, finish the screens: approved, [UI-30](decisions/interface.md#ui-30-the-look-is-approved).
+- **W-3**, set up the app: [`app/`](../app/README.md).
 - **W-16**, find an inverter that fits: [The inverter](hardware/facts.md#the-inverter).
 - **W-17**, price a 2 TB drive and redo the total: [Parts and prices](hardware/parts.md).
 - **W-21**, note which Mac it is: an M4 with 16 GB, [The computer](hardware/facts.md#the-computer).
