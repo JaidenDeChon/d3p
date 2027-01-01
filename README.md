@@ -1,4 +1,4 @@
-# d3p
+# ddp
 
 Digital doomsday prep: local AI models, Wikipedia and a reference library, all in one app that works with no internet.
 
