@@ -14,7 +14,7 @@ These make it much safer, but not as safe as a tested pack.
 - **Joints:** spot-welded nickel strip or proper holders. The cell seller says never to solder directly to a cell.
 - **Spacing:** plastic holders that keep the cells apart, inside a closed box that doesn't conduct.
 - **Distance from the EMP lining:** the lining conducts electricity, and its maker says it is flammable. No bare terminal can be able to touch it.
-- **Charging:** only through a charger set for this pack, with the lid open, on a surface that won't burn, while someone is there. Stop below 0°C (32°F) and above 45°C (113°F).
+- **Charging:** only through a charger set for this pack, stopping at about 16.4 volts for [the inverter](facts.md#the-inverter), with the lid open, on a surface that won't burn, while someone is there. Stop below 0°C (32°F) and above 45°C (113°F).
 
 ## In storage
 

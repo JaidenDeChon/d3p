@@ -5,7 +5,7 @@ Jaiden's design. Facts, fit and prices are in [the hardware pages](../hardware/R
 ## HW-1 A budget of about $1,500
 
 - **Basis:** Jaiden's idea
-- **Conflict:** as designed, the parts come to about $2,240 or more. See [Q-4](../open-questions.md#q-4-how-to-handle-the-budget).
+- **Conflict:** as designed, the parts come to about $2,390. See [Q-4](../open-questions.md#q-4-how-to-handle-the-budget).
 
 > "I'm thinking like a $1,500 budget."
 
@@ -92,6 +92,6 @@ About 13 inches and bright. A screen readable in direct sun was discussed and pa
 It sits in the case and turns battery power into the wall power the Mac needs, so the Mac stays unmodified.
 
 - **Basis:** Jaiden's choice among three options, the others being a Mac converted to 12 volts and a USB-C mini PC
-- **Conflict:** no inverter that fits has been found yet. See [W-16](../work-items.md#w-16-find-an-inverter-that-fits).
+- **Which one:** [a Mean Well that fits behind the Mac](../hardware/facts.md#the-inverter) was found. It hasn't been bought.
 
 > "Small inverter in the case"

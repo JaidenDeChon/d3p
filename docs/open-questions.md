@@ -24,11 +24,11 @@ It is a new app ([PRD-7](decisions/product.md#prd-7-one-new-app-that-combines-ev
 
 ## Q-4 How to handle the budget
 
-As designed, the parts come to about $2,240, some $740 over [$1,500](decisions/hardware.md#hw-1-a-budget-of-about-1500). The real figure is higher, because that total has a 1 TB drive in it and [the library needs 2 TB](library/README.md#which-drive-it-needs).
+As designed, the parts come to about $2,390, some $890 over [$1,500](decisions/hardware.md#hw-1-a-budget-of-about-1500).
 
-1. **Raise the budget.**
-2. **Build in stages:** leave the solar panel and library drive for later. The first stage is about $1,850. A used M4 Mac mini takes off roughly another $200.
-3. **Trim the design.**
+1. **Build in stages:** about $1,040 to start, with a Mac Jaiden owns standing in. The new Mac, solar panel and library drive come later. Until the drive goes in, there's no room for Wikipedia with pictures.
+2. **Use a Mac mini Jaiden already has:** about $1,490 for everything, and that Mac then lives in the case.
+3. **Raise the budget:** everything at once.
 
 **Our pick:** stages. More in [Parts and prices](hardware/parts.md).
 
@@ -55,7 +55,7 @@ One 100-watt panel fills the battery in a day but can't run the deck day and nig
 
 ## Q-7 Buy a 2 TB drive
 
-The planned library needs 1,019 GiB (1.09 TB) with its index files. 1 TB is too small, and 2 TB leaves about 825 GiB free. AI models aren't counted. No 2 TB drive has been picked or priced.
+The planned library needs 1,019 GiB (1.09 TB) with its index files. 1 TB is too small, and 2 TB leaves about 825 GiB free. AI models aren't counted. A 2 TB Kingston XS1000 was $349.50 on 2026-12-31 ([Parts and prices](hardware/parts.md)). Whether to buy it now or later depends on [Q-4](#q-4-how-to-handle-the-budget).
 
 **Our pick:** 2 TB. Buying it is Jaiden's call.
 

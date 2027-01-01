@@ -9,7 +9,19 @@ Read 2026-12-31. Estimates are Claude's own and marked. Some figures given aloud
 - **What it runs:** see [Models](../models.md#on-the-computers-looked-at).
 - **Power use:** Apple measures 4 W idle and 70 W at most. A reviewer saw the chip peak at about 38 W running a model. With the screen, keyboard and losses, about 61 to 69 W from the battery (estimate).
 - **Moving parts:** it has a fan.
-- **A comparable one that runs off USB-C:** the Minisforum AI X1 Pro-370 takes 65 to 100 W over USB-C and costs $1,255 with 32 GB and 1 TB. It needs no inverter. Its 1 TB is too small for the whole library.
+- **A comparable one that runs off USB-C:** the Minisforum AI X1 Pro-370 takes 65 to 100 W over USB-C and costs $1,255 with 32 GB and 1 TB. It wouldn't need an inverter. Its 1 TB is too small for the whole library.
+
+## The inverter
+
+For [HW-13](../decisions/hardware.md#hw-13-a-small-inverter-powers-the-mac-mini), the one found that fits is the Mean Well NTS-250P-112, by [its data sheet](https://www.meanwell.com/Upload/PDF/NTS-250P/NTS-250P-spec.pdf) and the seller's page. Plug-in inverters from Samlex, Cotek, Bestek and Victron were checked and don't fit.
+
+- **Size:** 186 x 100.5 x 34 mm, without a fan. The space behind the Mac is about 216 x 117 mm (estimate).
+- **Power:** 250 W, about 92% efficient, and a true sine wave like a wall outlet.
+- **Danger:** its output is as dangerous as a wall socket. It is made to be built into something and has wiring connectors, not an outlet, so it needs its own closed, vented box away from the EMP lining.
+- **Battery voltage:** it accepts up to 16.5 volts, and a full four-in-a-row pack reaches 16.8. The pack has to stop charging at about 16.4. Above 15.5 its status light already reads as a fault.
+- **Power saving:** leave it off. It starts at 10 W or less, and the Mac idles at 4 W. With it off, the inverter itself uses about 10 W while the deck sits idle.
+
+Still to check is [W-20](../work-items.md#w-20-check-the-inverter-in-place).
 
 ## Battery life and solar
 
@@ -17,10 +29,10 @@ Read 2026-12-31. Estimates are Claude's own and marked. Some figures given aloud
 
 | Use, with 28 cells | Mac on an inverter | Mac converted to 12 V |
 |---|---|---|
-| AI answering nonstop | 4.4 hours | 5 hours |
-| Answering about half the time | 6.5 hours | 7.5 hours |
+| AI answering nonstop | about 4 hours | 5 hours |
+| Answering about half the time | about 6 hours | 7.5 hours |
 
-Six hours of nonstop answers would take about 38 cells with an inverter, or 34 without.
+The inverter column counts the pack stopping at 16.4 volts, which costs about 8% of its run time. It doesn't count the 10 W the inverter uses on its own, which matters most when the deck is idle. Six hours of nonstop answers would take about 41 cells with an inverter, or 34 without.
 
 The solar figures are for a sunny desert climate, with about 5 hours of full-strength sun a day in December and 7.8 in May.
 
@@ -34,7 +46,7 @@ The solar figures are for a sunny desert climate, with about 5 hours of full-str
 Inside it is 14.66 x 10.24 x 6.12 inches (372 x 260 x 155 mm).
 
 - **Screen:** fits. The one checked is a 14-inch Lenovo M14d, 314 x 215 mm. The lined lid has about 356 x 244 mm.
-- **Computer and battery:** fit side by side under the keyboard. The pack needs about 140 mm of width and the Mac 127, which leaves about 89 mm for an inverter. Many are bigger than that.
+- **Computer and battery:** fit side by side under the keyboard. The pack needs about 140 mm of width and the Mac 127, which leaves about 89 mm beside them. [The inverter](#the-inverter) goes behind the Mac.
 - **Closing the lid:** works with a low-profile keyboard. There is about 40 mm between the keys and the screen (estimate), so skipping the cover looks fine.
 - **Trackpad:** a 65% keyboard is at least 305 mm wide. With the lining in, that leaves about 50 mm beside it. The space below it hasn't been measured. A small Perixx trackpad is 86 mm. The Pelican 1500 leaves about 100 mm.
 - **Weight:** about 16 pounds (estimate). The solar panel adds 4.

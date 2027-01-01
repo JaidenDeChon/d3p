@@ -109,24 +109,26 @@ Pick something that shows the map file inside a web app. Say whether it can sear
 
 ## Hardware
 
-### W-16 Find an inverter that fits
-
-Jaiden chose [a small inverter in the case](decisions/hardware.md#hw-13-a-small-inverter-powers-the-mac-mini), and none that fits has been found yet. About 89 mm of width is left beside the battery and a Mac mini. If none fits, the choice goes back to Jaiden.
-
-- **Waits on:** nothing
-- **Done when:** one is found with its size, price and efficiency, or none exists
-
-### W-17 Price a 2 TB drive and redo the total
-
-- **Waits on:** nothing
-- **Done when:** [parts.md](hardware/parts.md) has a real price in place of the 1 TB drive
-
 ### W-18 Design the inside of the case
 
 Jaiden leads this one ([PRD-6](decisions/product.md#prd-6-jaiden-designs-the-build-claude-assists)).
 
-- **Waits on:** W-16, [Q-5](open-questions.md#q-5-where-the-trackpad-goes), and Jaiden
+- **Waits on:** W-20, [Q-5](open-questions.md#q-5-where-the-trackpad-goes), and Jaiden
 
 ### W-19 Check prices again, then buy
 
 - **Waits on:** [Q-4](open-questions.md#q-4-how-to-handle-the-budget), and Jaiden's yes to each purchase
+
+### W-20 Check the inverter in place
+
+Its data sheet leaves some things unsettled for [this spot](hardware/facts.md#the-inverter). The drawing shows 5 cm of clearance for air, and there isn't that much to spare behind the Mac. It also reads anything over 15.5 volts as a fault, though it accepts 16.5.
+
+- **Waits on:** nothing for reading the installation manual
+- **Done when:** the clearance, box size, highest safe charge voltage and idle use are known, and the battery life is worked out again
+
+## Finished
+
+Ids that are done, so they aren't used again. Write each as `- **W-1**, what it was: where the result is.`
+
+- **W-16**, find an inverter that fits: [The inverter](hardware/facts.md#the-inverter).
+- **W-17**, price a 2 TB drive and redo the total: [Parts and prices](hardware/parts.md).

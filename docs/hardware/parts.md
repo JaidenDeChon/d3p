@@ -14,15 +14,18 @@ This prices [Jaiden's design](../decisions/hardware.md) as it stands, with a Mac
 | Perixx trackpad | $24.99 | Perixx |
 | 28 Samsung 35E cells | $154 | 18650 Battery Store |
 | USB-C charging board | $11.95 | DIY500AMP |
-| Protection board, fuses, holders, wire | $60 | Estimate |
-| Inverter and voltage regulator | $75 | Estimate |
+| Protection board, fuses, holders, wire, voltage regulator, inverter box | $100 | Estimate |
+| Mean Well NTS-250P-112 inverter | $126.83 | [TRC Electronics](https://www.trcelectronics.com/products/mean-well-nts-250p-112), 5 in stock |
 | Rubber mounts | $15 | Estimate |
 | Hub and cables | $40 | Estimate |
 | 100 W folding solar panel | $102.99 | Amazon, seen in a FlexSolar review |
-| **1 TB** library drive | $285.99 | Samsung P7, from a December guide |
-| **Total** | **about $2,240** | about $740 over $1,500 |
+| 2 TB library drive, Kingston XS1000 | $349.50 | Amazon, by a [price tracker](https://trackpin.co/p/B0CCQG7RS8) |
+| **Total** | **about $2,390** | about $890 over $1,500 |
 
-**The total is too low.** It has a 1 TB drive, and [the library needs 2 TB](../library/README.md#which-drive-it-needs). No 2 TB drive has been priced ([W-17](../work-items.md#w-17-price-a-2-tb-drive-and-redo-the-total)).
+Smaller totals, from the same list:
+
+- **Without the Mac:** about $1,490.
+- **Without the Mac, solar panel and library drive:** about $1,040.
 
 ## Notes
 
