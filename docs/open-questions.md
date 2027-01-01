@@ -1,12 +1,10 @@
 # Open questions
 
-Each one waits for Jaiden. **Our pick** is Claude's and decides nothing. Ask one at a time. For the hardware, the order below is the order to ask in.
+Each one waits for Jaiden. **Our pick** is Claude's and decides nothing. Ask one at a time.
 
 | Id | Question | Holds up |
 |---|---|---|
 | [Q-2](#q-2-how-much-of-pretty-wiki-goes-into-the-new-app) | How much of Pretty Wiki goes into the new app? | Setting up the app |
-| [Q-5](#q-5-where-the-trackpad-goes) | Where does the trackpad go? | The layout inside the case |
-| [Q-6](#q-6-how-much-solar) | How much solar? | Which panel |
 | [Q-7](#q-7-buy-a-2-tb-drive) | Buy a 2 TB drive? | Loading the rest of the library |
 | [Q-8](#q-8-keep-the-four-bundles-with-no-stated-source) | Keep the four bundles with no stated source? | Nothing |
 | [Q-9](#q-9-which-license-for-this-repo) | Which license for this repo? | Anyone else legally using the code |
@@ -21,30 +19,9 @@ It is a new app ([PRD-7](decisions/product.md#prd-7-one-new-app-that-combines-ev
 
 **Our pick:** start the reader, sidebar and Command K search from Pretty Wiki's, and leave Pretty Wiki a separate app. Answering questions is a different part, see [P-22](proposals.md#p-22-the-parts-underneath).
 
-## Q-5 Where the trackpad goes
-
-A 65% keyboard leaves about 2 inches beside it in the Pelican 1450.
-
-1. **Beside it, tiny:** a 40 mm trackpad.
-2. **Below the keyboard:** a normal one, and the case stays the same.
-3. **Beside it, in a bigger case:** the Pelican 1500, $199.95, leaves about 4 inches.
-
-Whether a normal trackpad fits below the keyboard hasn't been measured yet.
-
-**Our pick:** below the keyboard. More in [Fit](hardware/facts.md#fit-in-the-pelican-1450).
-
-## Q-6 How much solar
-
-One 100-watt panel fills the battery in a day but can't run the deck day and night.
-
-1. **One panel:** charge by day, use at night.
-2. **Three or four panels:** about 340 watts would run it around the clock in winter (estimate).
-
-**Our pick:** one panel. More in [Solar](hardware/facts.md#battery-life-and-solar).
-
 ## Q-7 Buy a 2 TB drive
 
-The planned library needs 1,019 GiB (1.09 TB) with its index files. 1 TB is too small, and 2 TB leaves about 825 GiB free. AI models aren't counted. A 2 TB Kingston XS1000 was $349.50 on 2026-12-31 ([Parts and prices](hardware/parts.md)). It is counted in the $1,400 for the parts.
+The planned library needs 1,019 GiB (1.09 TB) with its index files. 1 TB is too small, and 2 TB leaves about 825 GiB free. AI models aren't counted. A 2 TB Kingston XS1000 was $349.50 on 2026-12-31 ([Parts and prices](hardware/parts.md)). It is counted in the $1,530 for the parts.
 
 **Our pick:** 2 TB. Buying it is Jaiden's call.
 
@@ -89,5 +66,7 @@ Ids that are no longer open, so they aren't used again. Write each as `- **Q-1**
 - **Q-1**, which chat sample to build on: Nuxt UI, [UI-28](decisions/interface.md#ui-28-nuxt-ui-made-to-feel-like-swiftui).
 - **Q-3**, how to power the computer: a small inverter, [HW-13](decisions/hardware.md#hw-13-a-small-inverter-powers-the-mac-mini).
 - **Q-4**, how to handle the budget: a Mac mini Jaiden already has, [HW-14](decisions/hardware.md#hw-14-the-deck-uses-a-mac-mini-jaiden-already-has).
+- **Q-5**, where the trackpad goes: below the keyboard, [HW-15](decisions/hardware.md#hw-15-a-normal-trackpad-below-the-keyboard).
+- **Q-6**, how much solar: one panel, [HW-16](decisions/hardware.md#hw-16-one-solar-panel).
 - **Q-10**, whether `library-search` should stay private: it is public.
 - **Q-11**, what to do about wikiHow: it counts as available, [LIB-13](decisions/library.md#lib-13-wikihow-counts-as-available).

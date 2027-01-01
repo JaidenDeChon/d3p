@@ -106,7 +106,7 @@ Pick something that shows the map file inside a web app. Say whether it can sear
 
 Jaiden leads this one ([PRD-6](decisions/product.md#prd-6-jaiden-designs-the-build-claude-assists)).
 
-- **Waits on:** W-20, W-21, [Q-5](open-questions.md#q-5-where-the-trackpad-goes), and Jaiden
+- **Waits on:** W-20, W-21, and Jaiden
 
 ### W-19 Check prices again, then buy
 

@@ -46,8 +46,10 @@ The solar figures are for a sunny desert climate, with about 5 hours of full-str
 
 - **Charging by day:** a 100 W panel stores roughly 350 Wh a day in December and 550 in May, so it fills the pack in either.
 - **Running from the sun:** a reviewer got 78 W from a 100 W panel at noon, and 62 W on a 100°F day. That carries mixed use around midday, not nonstop answers.
-- **Day and night on sun alone:** about 340 W of panels in December, or 220 W in May (estimates).
-- **The input:** through USB-C that panel gives only about 42 W (source not written down). A 12-volt input gets the full amount.
+- **Day and night on sun alone:** about 340 W of panels in December, or 220 W in May, and a battery about three times this size, which won't fit in the case (estimates).
+- **The charger:** a panel can't be wired straight to a lithium pack. The [Genasun GV-5-Li-16.7V](https://sunforgellc.com/product/gv-5/) is made for four lithium cells in a row, costs $104 and can be used with up to 100 W of panels, though it is rated for 75. It stops at 16.7 volts. Its maker recommends panels with an open-circuit voltage of 22 or less. Whether it's in stock couldn't be confirmed.
+- **The panel:** the [BougeRV 100 W](https://www.bougerv.com/products/100w-portable-solar-panel) is rated at 21 volts open-circuit and weighs 6.9 pounds. Folded it is 23 x 22 inches, so it travels outside the case. A cheaper FlexSolar panel gives no voltage, so it can't be matched to the charger.
+- **The input:** through USB-C the FlexSolar panel gives only about 42 W (source not written down). A 12-volt input gets the full amount.
 
 ## Fit in the Pelican 1450
 
@@ -56,8 +58,8 @@ Inside it is 14.66 x 10.24 x 6.12 inches (372 x 260 x 155 mm).
 - **Screen:** fits. The one checked is a 14-inch Lenovo M14d, 314 x 215 mm. The lined lid has about 356 x 244 mm.
 - **Computer and battery:** fit side by side under the keyboard. The pack needs about 140 mm of width and the Mac 127, which leaves about 89 mm. That isn't enough for [the inverter](#the-inverter), which needs the battery laid out differently.
 - **Closing the lid:** works with a low-profile keyboard. There is about 40 mm between the keys and the screen (estimate), or 25 mm above [the inverter](#the-inverter), so skipping the cover looks fine.
-- **Trackpad:** a 65% keyboard is at least 305 mm wide. With the lining in, that leaves about 50 mm beside it. The space below it hasn't been measured. A small Perixx trackpad is 86 mm. The Pelican 1500 leaves about 100 mm.
-- **Weight:** about 16 pounds (estimate). The solar panel adds 4.
+- **Trackpad:** [below the keyboard](../decisions/hardware.md#hw-15-a-normal-trackpad-below-the-keyboard). A Keychron K7 is 97.5 mm deep and the Perixx trackpad is 86 x 75 mm, so together they use about 173 of the 244 mm. That leaves about 70 mm for air openings and the power input (estimate). Beside the keyboard only about 50 mm is left.
+- **Weight:** about 16 pounds (estimate). The solar panel adds about 7.
 
 ## EMP lining
 

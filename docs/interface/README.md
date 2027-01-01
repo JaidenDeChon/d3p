@@ -22,4 +22,4 @@ A reading aid. The decisions behind each part are linked.
 - **Library:** shelves, one search, reading, link graph ([UI-13](../decisions/interface.md#ui-13-people-can-read-the-whole-library-themselves) to [UI-15](../decisions/interface.md#ui-15-one-search-and-shelves))
 - **Search:** Command K ([UI-12](../decisions/interface.md#ui-12-a-dynamic-search))
 - **Around it all:** sidebar, favorites, profiles, footer, terminal, themes ([UI-16](../decisions/interface.md#ui-16-favorites-with-folders-and-past-chats) to [UI-21](../decisions/interface.md#ui-21-a-terminal-for-advanced-users))
-- **Everywhere:** few words, and usable by anybody ([UI-8](../decisions/interface.md#ui-8-as-few-words-as-possible), [UI-23](../decisions/interface.md#ui-23-accessibility-is-a-main-focus))
+- **Everywhere:** few words, a glow and bounce on everything you can press ([UI-29](../decisions/interface.md#ui-29-everything-you-can-press-glows-and-sinks)), and usable by anybody ([UI-8](../decisions/interface.md#ui-8-as-few-words-as-possible), [UI-23](../decisions/interface.md#ui-23-accessibility-is-a-main-focus))
