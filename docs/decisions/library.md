@@ -45,7 +45,7 @@ It is in, and already part of the Mac's download.
 ## LIB-6 wikiHow waits for the new drive
 
 - **Basis:** Jaiden's idea
-- **Conflict:** there is no permitted offline copy, even with a bigger drive. See [Q-11](../open-questions.md#q-11-what-to-do-about-wikihow).
+- **Later:** which copy, in [LIB-13](#lib-13-wikihow-counts-as-available)
 
 ## LIB-7 Repair, power and radio go on the new drive
 
@@ -86,3 +86,11 @@ Kindergarten to 12th grade. Which sources cover it is Claude's reading, see [P-1
 - **Basis:** Jaiden's idea
 
 > "Let's make sure that there's also K-12 educational content too."
+
+## LIB-13 wikiHow counts as available
+
+It goes on the new drive, using the copy that World Possible lists. [What's known about that copy](../library/README.md#wikihow) includes that nobody has confirmed wikiHow allows it. This repo never holds or ships the files.
+
+- **Basis:** Jaiden's choice. Claude had suggested leaving it out.
+
+> "mark it as available please."

@@ -11,7 +11,6 @@ Each one waits for Jaiden. **Our pick** is Claude's and decides nothing. Ask one
 | [Q-7](#q-7-buy-a-2-tb-drive) | Buy a 2 TB drive? | Loading the rest of the library |
 | [Q-8](#q-8-keep-the-four-bundles-with-no-stated-source) | Keep the four bundles with no stated source? | Nothing |
 | [Q-9](#q-9-which-license-for-this-repo) | Which license for this repo? | Anyone else legally using the code |
-| [Q-11](#q-11-what-to-do-about-wikihow) | What to do about wikiHow? | Nothing |
 
 ## Q-2 How much of Pretty Wiki goes into the new app
 
@@ -56,7 +55,7 @@ One 100-watt panel fills the battery in a day but can't run the deck day and nig
 
 ## Q-7 Buy a 2 TB drive
 
-The planned library needs 975 GiB (1.05 TB) with its index files. 1 TB is too small, and 2 TB leaves about 869 GiB free. AI models aren't counted. No 2 TB drive has been picked or priced.
+The planned library needs 1,019 GiB (1.09 TB) with its index files. 1 TB is too small, and 2 TB leaves about 825 GiB free. AI models aren't counted. No 2 TB drive has been picked or priced.
 
 **Our pick:** 2 TB. Buying it is Jaiden's call.
 
@@ -82,15 +81,6 @@ What bears on it: `library-search` and two of the Python tools use libzim, which
 
 **Our pick:** GPL-3.0, for both repos. The plans and guides could use CC BY-SA 4.0. This isn't legal advice.
 
-## Q-11 What to do about wikiHow
-
-Jaiden wanted it once there's a bigger drive ([LIB-6](decisions/library.md#lib-6-wikihow-waits-for-the-new-drive)). [No permitted offline copy exists](library/README.md#left-out).
-
-1. **Leave it out:** other sources cover some of the same ground.
-2. **Ask wikiHow for permission.**
-
-**Our pick:** leave it out.
-
 ## Floated, not asked
 
 - **Maps as their own project.** Jaiden wondered about it on 2026-12-31. For now they stay with the reference material.
@@ -103,3 +93,4 @@ Ids that are no longer open, so they aren't used again. Write each as `- **Q-1**
 - **Q-1**, which chat sample to build on: Nuxt UI, [UI-28](decisions/interface.md#ui-28-nuxt-ui-made-to-feel-like-swiftui).
 - **Q-3**, how to power the computer: a small inverter, [HW-13](decisions/hardware.md#hw-13-a-small-inverter-powers-the-mac-mini).
 - **Q-10**, whether `library-search` should stay private: it is public.
+- **Q-11**, what to do about wikiHow: it counts as available, [LIB-13](decisions/library.md#lib-13-wikihow-counts-as-available).

@@ -69,7 +69,7 @@ Make sure each one returns readable text. LibreTexts looked empty until it had i
 
 ### W-10 Turn the K-12 sources into library files
 
-Most are PDFs or packages the search can't read yet. See [K-12](library/k-12.md).
+Most are PDFs or packages the search can't read yet. See [K-12](library/k-12.md). [wikiHow](library/README.md#wikihow) needs converting too.
 
 - **Waits on:** nothing
 - **Done when:** a tool in `library-tools/` packs them into `.zim` files, tested on one source

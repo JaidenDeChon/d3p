@@ -30,7 +30,6 @@ Edit it by hand. The `group` column decides what counts:
 | `undecided` | Waiting for Jaiden's answer |
 | `option` | Could be added |
 | `smaller version` | A smaller stand-in for something already in |
-| `not available` | No permitted copy |
 
 `replaces` names a source this one takes the place of, so nothing is counted twice.
 

@@ -7,7 +7,7 @@ Selling is [a maybe](decisions/product.md#prd-3-selling-it-is-a-maybe). These ar
 `library-tools/sources.csv` has the license for each source and whether it could go on a sold deck.
 
 - **Would have to come out of what's on the Mac (about 23 GiB):** iFixit and PhET unless a license is bought. LibreTexts and Open Textbook Library unless filtered page by page. MedlinePlus, CD3WD, the Internet Encyclopedia of Philosophy, and the four bundles in [Q-8](open-questions.md#q-8-keep-the-four-bundles-with-no-stated-source).
-- **Would have to come out of the additions:** Khan Academy, Core Knowledge, CK-12, Mustard Seed, LibreTexts K-12, Low-tech Magazine, Army manuals unless filtered, and Survivor Library until checked book by book.
+- **Would have to come out of the additions:** Khan Academy, [wikiHow](library/README.md#wikihow), Core Knowledge, CK-12, Mustard Seed, LibreTexts K-12, Low-tech Magazine, Army manuals unless filtered, and Survivor Library until checked book by book.
 - **Can stay, with credit:** Wikipedia and its sister projects, MDWiki, ProofWiki, Stack Exchange, Appropedia, Energypedia, OpenStreetMap and the open studies.
 - **Project Gutenberg:** no royalty only if every mention of Project Gutenberg is removed. Otherwise 20% of gross profits. A few thousand titles are still copyrighted and must be dropped.
 - **US government items:** can stay without agency seals or any hint of endorsement. Drop anything in them credited to someone else.
