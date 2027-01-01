@@ -14,18 +14,18 @@ This prices [Jaiden's design](../decisions/hardware.md) as it stands, with a Mac
 | Perixx trackpad | $24.99 | Perixx |
 | 28 Samsung 35E cells | $154 | 18650 Battery Store |
 | USB-C charging board | $11.95 | DIY500AMP |
-| Protection board, fuses, holders, wire, voltage regulator, inverter box | $100 | Estimate |
-| Inverter, [not settled](facts.md#the-inverter) | $126.83 | The price of one now ruled out, kept as a placeholder. With the Bestek the total drops by about $75. |
+| Protection board, fuses, holders, wire, voltage regulator, 12-volt socket | $85 | Estimate |
+| Bestek MRZ3011HU [inverter](facts.md#the-inverter), 300 W | $46.99 | [Bestek](https://www.bestek.com/products/bestek-300w-power-inverter-pure-sine-wave), on sale from $62.49. |
 | Rubber mounts | $15 | Estimate |
 | Hub and cables | $40 | Estimate |
 | 100 W folding solar panel | $102.99 | Amazon, seen in a FlexSolar review |
 | 2 TB library drive, Kingston XS1000 | $349.50 | Amazon, by a [price tracker](https://trackpin.co/p/B0CCQG7RS8) |
-| **Total** | **about $2,390** | about $890 over $1,500 |
+| **Total** | **about $2,300** | about $800 over $1,500 |
 
 Smaller totals, from the same list:
 
-- **Without the Mac:** about $1,490.
-- **Without the Mac, solar panel and library drive:** about $1,040.
+- **Without the Mac:** about $1,400.
+- **Without the Mac, solar panel and library drive:** about $950.
 
 ## Notes
 

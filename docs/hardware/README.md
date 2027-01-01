@@ -21,4 +21,4 @@ Ask one at a time, in this order.
 2. [Where the trackpad goes](../open-questions.md#q-5-where-the-trackpad-goes)
 3. [How much solar](../open-questions.md#q-6-how-much-solar)
 
-Also missing: [an inverter that fits](facts.md#the-inverter) and takes a full battery, for [HW-13](../decisions/hardware.md#hw-13-a-small-inverter-powers-the-mac-mini).
+[The inverter](facts.md#the-inverter) fits only on paper so far, and has to be measured before the battery is built.

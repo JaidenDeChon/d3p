@@ -13,11 +13,15 @@ Read 2026-12-31. Estimates are Claude's own and marked. Some figures given aloud
 
 ## The inverter
 
-For [HW-13](../decisions/hardware.md#hw-13-a-small-inverter-powers-the-mac-mini). **None is confirmed yet**, see [W-16](../work-items.md#w-16-find-an-inverter-that-fits).
+For [HW-13](../decisions/hardware.md#hw-13-a-small-inverter-powers-the-mac-mini), the [Bestek MRZ3011HU](https://www.bestek.com/products/bestek-300w-power-inverter-pure-sine-wave) takes a full battery and fits on paper. It hasn't been bought or measured.
 
-- **What it needs:** to fit about 216 x 117 mm behind the Mac (estimate) with room for air, and to accept a full battery. A four-in-a-row 18650 pack reaches 16.8 volts, more than most 12-volt inverters take.
-- **Best match so far:** the [Bestek 300 W pure sine](https://www.bestek.com/products/bestek-300w-pure-sine-wave-power-inverter-dc-12v-to-ac-110v), $65.88, with its own case, outlets and fan. An [older manual](https://www.notice-facile.com/en/manual/2128976/bestek+mrz3011hu) gives 161 x 98.5 x 57.5 mm and says it shuts off above 15 to 16 volts. Newer store listings say it accepts up to 17. The current version's size and limit are unconfirmed.
-- **A way around the voltage:** a ready-made 12-volt lithium iron phosphate battery tops out at about 14.6 volts, so it works with any of them. See [The ready-made one](battery-safety.md#the-ready-made-one).
+- **Voltage:** a full pack is four cells in a row at 4.2 volts, or 16.8. [Bestek's current manual](https://cdn.shopify.com/s/files/1/0847/2510/4888/files/bestek-pilot-manual20261127641116-7f7aafb3.pdf) says it accepts 11 to 17 volts and shuts off at 17 to 18. That leaves 0.2 volts to spare.
+- **Check the label when it arrives:** an [older manual](https://www.notice-facile.com/en/manual/2128976/bestek+mrz3011hu) for the same model number says it shuts off at 15 to 16 volts, and old stock could still be on sale. The label or manual has to say 17.
+- **Power:** a pure sine wave, rated for 300 W nonstop. The Mac draws 70 W at most.
+- **Size:** Bestek doesn't publish one. Two sellers give 206 x 135 x 66 mm, and the older manual gives 161 x 98.5 x 57.5.
+- **Fit, at the sellers' size:** beside the Mac with about 23 mm to spare, only if the battery is built long and flat behind them, about 294 x 70 x 42 mm. It stands taller than the Mac, which leaves about 25 mm between the keys and the screen. Bestek asks for clear space around the vents without giving a distance. **Measure the real one before building the battery.**
+- **Connection:** it has a car plug and no battery clamps, so the case needs a 12-volt socket.
+- **More room on voltage:** a ready-made 12-volt lithium iron phosphate battery tops out at about 14.6 volts. See [The ready-made one](battery-safety.md#the-ready-made-one).
 
 Ruled out:
 
@@ -48,8 +52,8 @@ The solar figures are for a sunny desert climate, with about 5 hours of full-str
 Inside it is 14.66 x 10.24 x 6.12 inches (372 x 260 x 155 mm).
 
 - **Screen:** fits. The one checked is a 14-inch Lenovo M14d, 314 x 215 mm. The lined lid has about 356 x 244 mm.
-- **Computer and battery:** fit side by side under the keyboard. The pack needs about 140 mm of width and the Mac 127, which leaves about 89 mm beside them. [An inverter](#the-inverter) would go behind the Mac.
-- **Closing the lid:** works with a low-profile keyboard. There is about 40 mm between the keys and the screen (estimate), so skipping the cover looks fine.
+- **Computer and battery:** fit side by side under the keyboard. The pack needs about 140 mm of width and the Mac 127, which leaves about 89 mm. That isn't enough for [the inverter](#the-inverter), which needs the battery laid out differently.
+- **Closing the lid:** works with a low-profile keyboard. There is about 40 mm between the keys and the screen (estimate), or 25 mm above [the inverter](#the-inverter), so skipping the cover looks fine.
 - **Trackpad:** a 65% keyboard is at least 305 mm wide. With the lining in, that leaves about 50 mm beside it. The space below it hasn't been measured. A small Perixx trackpad is 86 mm. The Pelican 1500 leaves about 100 mm.
 - **Weight:** about 16 pounds (estimate). The solar panel adds 4.
 

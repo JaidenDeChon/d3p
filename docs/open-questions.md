@@ -24,10 +24,10 @@ It is a new app ([PRD-7](decisions/product.md#prd-7-one-new-app-that-combines-ev
 
 ## Q-4 How to handle the budget
 
-As designed, the parts come to about $2,390, some $890 over [$1,500](decisions/hardware.md#hw-1-a-budget-of-about-1500).
+As designed, the parts come to about $2,300, some $800 over [$1,500](decisions/hardware.md#hw-1-a-budget-of-about-1500).
 
-1. **Build in stages:** about $1,040 to start, with a Mac Jaiden owns standing in. The new Mac, solar panel and library drive come later. Until the drive goes in, there's no room for Wikipedia with pictures.
-2. **Use a Mac mini Jaiden already has:** about $1,490 for everything, and that Mac then lives in the case.
+1. **Build in stages:** about $950 to start, with a Mac Jaiden owns standing in. The new Mac, solar panel and library drive come later. Until the drive goes in, there's no room for Wikipedia with pictures.
+2. **Use a Mac mini Jaiden already has:** about $1,400 for everything, and that Mac then lives in the case.
 3. **Raise the budget:** everything at once.
 
 **Our pick:** stages. More in [Parts and prices](hardware/parts.md).
