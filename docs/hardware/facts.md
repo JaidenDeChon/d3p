@@ -4,12 +4,12 @@ Read 2026-12-31. Estimates are Claude's own and marked. Some figures given aloud
 
 ## The computer
 
-It is [a Mac mini Jaiden already has](../decisions/hardware.md#hw-14-the-deck-uses-a-mac-mini-jaiden-already-has). These facts are for the small model sold since late 2024, 127 mm square. Older ones are 197 mm square, which with the 70 mm battery behind them is too deep for the 260 mm case. [Check which one it is](../work-items.md#w-21-note-which-mac-it-is) first.
+It is [a Mac mini Jaiden already has](../decisions/hardware.md#hw-14-the-deck-uses-a-mac-mini-jaiden-already-has): an M4 with 16 GB, sold since late 2024. It is 127 x 127 x 50 mm, by [Apple's specifications](https://support.apple.com/en-us/121555).
 
 - **Power input:** the Mac mini takes only 100 to 240 volts from a wall, by Apple's specifications. Inside, its supply makes about 12.6 volts, by ChargerLAB's teardown, which is why a 12-volt conversion is possible. One service charges $249.95 for it, voids Apple's warranty and is sold out.
-- **Memory:** it can't be added later, so what the Mac has now decides which models run. A new one is $899 with 16 GB, $1,099 with 24 GB and $1,299 with 32 GB, by a December price guide.
+- **Memory:** 16 GB, and it can't be added later. If the Mac is ever replaced, a new one is $899 with 16 GB, $1,099 with 24 GB and $1,299 with 32 GB, by a December price guide.
 - **What it runs:** see [Models](../models.md#on-the-computers-looked-at).
-- **Power use:** Apple measures 4 W idle and 70 W at most. A reviewer saw the chip peak at about 38 W running a model. With the screen, keyboard and losses, about 61 to 72 W from the battery (estimate).
+- **Power use:** [Apple measures](https://support.apple.com/en-us/103253) 4 W idle and 65 W at most. A reviewer saw the chip peak at about 38 W running a model. With the screen, keyboard and losses, about 61 to 72 W from the battery (estimate).
 - **Moving parts:** it has a fan.
 - **A comparable one that runs off USB-C:** the Minisforum AI X1 Pro-370 takes 65 to 100 W over USB-C and costs $1,255 with 32 GB and 1 TB. It wouldn't need an inverter. Its 1 TB is too small for the whole library.
 
@@ -19,7 +19,7 @@ For [HW-13](../decisions/hardware.md#hw-13-a-small-inverter-powers-the-mac-mini)
 
 - **Voltage:** a full pack is four cells in a row at 4.2 volts, or 16.8. [Bestek's current manual](https://cdn.shopify.com/s/files/1/0847/2510/4888/files/bestek-pilot-manual20261127641116-7f7aafb3.pdf) says it accepts 11 to 17 volts and shuts off at 17 to 18. That leaves 0.2 volts to spare.
 - **Check the label when it arrives:** an [older manual](https://www.notice-facile.com/en/manual/2128976/bestek+mrz3011hu) for the same model number says it shuts off at 15 to 16 volts, and old stock could still be on sale. The label or manual has to say 17.
-- **Power:** a pure sine wave, rated for 300 W nonstop. The Mac draws 70 W at most.
+- **Power:** a pure sine wave, rated for 300 W nonstop. The Mac draws 65 W at most.
 - **Size:** Bestek doesn't publish one. Two sellers give 206 x 135 x 66 mm, and the older manual gives 161 x 98.5 x 57.5.
 - **Fit, at the sellers' size:** beside the Mac with about 23 mm to spare, only if the battery is built long and flat behind them, about 294 x 70 x 42 mm. It stands taller than the Mac, which leaves about 25 mm between the keys and the screen. Bestek asks for clear space around the vents without giving a distance. **Measure the real one before building the battery.**
 - **Connection:** it has a car plug and no battery clamps, so the case needs a 12-volt socket.

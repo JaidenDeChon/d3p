@@ -98,9 +98,11 @@ It sits in the case and turns battery power into the wall power the Mac needs, s
 It goes in the finished deck and stays there, so there is no new computer to buy. [The other parts](../hardware/parts.md) come to about $1,530.
 
 - **Basis:** Jaiden's choice among three options, the others being building in stages and raising the budget. It settles the budget. It isn't a yes to buy any part.
-- **Not said:** which Mac. The [fit, battery life](../hardware/facts.md#the-computer) and [models](../models.md) depend on it, see [W-21](../work-items.md#w-21-note-which-mac-it-is).
+- **Which one:** an M4 with 16 GB of memory. It [fits the plan](../hardware/facts.md#the-computer) as it stands. Its memory limits [which models run](../models.md).
 
 > "Use a Mac mini I have"
+
+> "M4 with 16 GB"
 
 ## HW-15 A normal trackpad below the keyboard
 
