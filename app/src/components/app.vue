@@ -54,7 +54,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', keys))
 <template>
   <UApp>
     <div v-if="broken" class="stuck" role="alert"><p>The app isn't running.</p><UButton color="primary" variant="solid" @click="start">Try again</UButton></div>
-    <div v-else-if="ready" class="shell" :class="{ closed: !d.sideOpen || !d.roomy }">
+    <div v-else-if="ready" class="shell" :class="{ closed: !d.sideOpen || !d.roomy, snug: !d.roomy }">
       <a class="skip" href="#content">Skip to content</a>
       <header class="top">
         <div class="lead">
