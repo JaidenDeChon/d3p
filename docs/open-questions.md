@@ -61,13 +61,20 @@ The planned library needs 1,019 GiB (1.09 TB) with its index files. 1 TB is too 
 
 ## Q-8 Keep the four bundles with no stated source
 
-The medicine, water, food and post-disaster bundles (Kiwix's `zimgit` files, 0.8 GiB) are part of the Mac's download. They record no source or license. A public review on GitHub (snug-harbor, issue 73) says bundles of this kind hold in-print books, among them the SAS Survival Handbook and Foxfire. **That is unconfirmed**, and nobody here has opened them to check.
+The medicine, water, food and post-disaster bundles (Kiwix's `zimgit` files, 0.8 GiB) are on the Mac. They record no source or license.
+
+Opened on 2026-12-31: 144 PDFs, many of them in two bundles at once.
+
+- **In-print books are in there.** The SAS Survival Handbook, whose file is named after a download site, the SAS Self-Defense Handbook, and Foxfire One, Two and Three. All are in the post-disaster bundle.
+- **US government manuals:** Army and Marine Corps first aid, survival and wilderness medicine, Emergency War Surgery, the USDA canning guide and FEMA guides. [Field guides](decisions/library.md#lib-8-field-guides-go-on-the-new-drive) and [more medicine](decisions/library.md#lib-9-more-medicine-goes-on-the-new-drive) already bring some of these from their own publishers.
+- **Hard to replace:** Where There Is No Doctor, Where There Is No Dentist and A Book for Midwives, from Hesperian. They are written for people with no doctor. Their terms for copying haven't been read.
+- **Not reliable:** a guide to tongue diagnosis in Chinese medicine sits beside the medical books, and the search would treat it as a medical reference.
 
 1. **Keep them.**
 2. **Leave them out:** other sources cover much of the same ground.
-3. **Look inside first,** then decide.
+3. **Rebuild them:** keep the government manuals and whatever else allows copying, and drop the rest.
 
-**Our pick:** look inside first. Until then they are left out of every total.
+**Our pick:** rebuild them, after reading Hesperian's terms. Until then they are left out of every total.
 
 ## Q-9 Which license for this repo
 

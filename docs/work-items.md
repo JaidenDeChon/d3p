@@ -60,13 +60,6 @@ Medical and survival questions above all, and questions the library can't answer
 
 ## Library
 
-### W-9 Check each finished collection
-
-Make sure each one returns readable text. LibreTexts looked empty until it had its own reader.
-
-- **Waits on:** the Mac's download. 23 of 30 were in when last read on 2026-12-31.
-- **Done when:** every collection is listed as readable, or as browse only
-
 ### W-10 Turn the K-12 sources into library files
 
 Most are PDFs or packages the search can't read yet. See [K-12](library/k-12.md). [wikiHow](library/README.md#wikihow) needs converting too.

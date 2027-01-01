@@ -17,6 +17,8 @@ It is there for the app to use. Using it is [a proposal](../proposals.md#p-22-th
 
 **Never pass a raw question to the index inside a library file.** It only returns pages that contain every word.
 
+**Books inside library files are often PDFs,** and the index inside the file skips them. `library-search` makes a separate index of their text, which has to be made again when a collection is added or updated.
+
 **LibreTexts needs its own reader,** because its pages are empty shells. The `library-search` README says where the text is. `link_index.py` handles it too, and so must anything else that opens those files.
 
 ## Why keywords first
