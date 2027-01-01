@@ -2,7 +2,7 @@
 
 What goes on the drive, in what order, and how it's searched.
 
-**Status, 2026-12-31:** Jaiden has been through the list. A few details are still proposals: [P-13](../proposals.md#p-13-the-k-12-sources-count-as-in) to [P-16](../proposals.md#p-16-the-loading-order-between-maps-and-survivor-library) and [P-24](../proposals.md#p-24-all-of-project-gutenberg-is-the-book-library). The first part is downloading on Jaiden's Mac, with 23 of 30 collections in when last read. The rest waits for [a 2 TB drive](../open-questions.md#q-7-buy-a-2-tb-drive).
+**Status, 2026-12-31:** Jaiden has been through the list. A few details are still proposals: [P-13](../proposals.md#p-13-the-k-12-sources-count-as-in) to [P-16](../proposals.md#p-16-the-loading-order-between-maps-and-survivor-library) and [P-24](../proposals.md#p-24-all-of-project-gutenberg-is-the-book-library). The first part is on Jaiden's Mac: all 30 collections are in and passed their checksums. The rest waits for [a 2 TB drive](../open-questions.md#q-7-buy-a-2-tb-drive).
 
 | Page | What's in it |
 |---|---|
@@ -16,7 +16,7 @@ Totals come from `python3 library-tools/drive_plans.py`. 1 GiB is 1.07 GB.
 
 ## On the Mac: 199 GiB
 
-Full English Wikipedia with pictures is 121 GiB and was there already. The Mac is adding 30 collections. Without the four bundles below, they come to 78 GiB.
+Full English Wikipedia with pictures is 121 GiB and was there already. The Mac has 30 more collections. Without the four bundles below, they come to 78 GiB.
 
 - **Encyclopedia:** World Factbook, Internet Encyclopedia of Philosophy
 - **Science and math:** eight LibreTexts shelves, ProofWiki, math Q&A, PhET simulations, Wikibooks, Open Textbook Library
@@ -71,6 +71,15 @@ There is no ready-made file, so `build_studies.py` makes this shelf. It keeps on
 
 - **Medicine and life sciences:** PubMed Central has over 3.4 million open papers. A trial of 36 came to about 38 KB each, so 60 GiB holds about 1.7 million. Fetching that many one after another takes about ten days (estimate).
 - **Math and physics:** arXiv doesn't allow bulk copying of full papers, so this part holds abstracts and links.
+
+## What was checked
+
+All 30 collections were opened and searched on the Mac on 2026-12-31.
+
+- **Readable and searchable:** 29 of them.
+- **Browse only:** PhET, which has no text.
+- **Needed extra work:** many hold whole books as PDFs, which a library file's own index skips. That hid the four bundles and most of the Open Textbook Library completely. `library-search` now reads 4,808 PDFs, 197,870 pages, into an index of about 0.8 GB beside the library.
+- **Still not searchable:** 58 PDFs with no text inside, probably scans. Most are in CD3WD and Appropedia. They need text recognition (OCR), and Survivor Library, which is scans, may need the same.
 
 ## Shelves
 
