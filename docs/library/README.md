@@ -41,20 +41,29 @@ Jaiden set the first and the last. The order between them is [a proposal](../pro
 | 7 | Repair, power and radio | 8 GiB |
 | 8 | More medicine: military textbooks and manuals, NHS medicine pages, and medical Q&A that Claude added | 6 GiB |
 | 9 | Everyday living Q&A | 0.5 GiB |
-| 10 | Survivor Library | 205 GiB |
+| 10 | [wikiHow](#wikihow), March 2023 | 44 GiB |
+| 11 | Survivor Library | 205 GiB |
 
 The map is vector data from OpenStreetMap, so it stays sharp when zoomed. Nothing has been chosen to [open it with](../work-items.md#w-15-work-out-offline-maps).
 
 ## Which drive it needs
 
-**2 TB.** The library is 955 GiB, or 975 GiB (1.05 TB) with 20 GiB for index files.
+**2 TB.** The library is 999 GiB, or 1,019 GiB (1.09 TB) with 20 GiB for index files.
 
 | Drive | Formatted | What's left |
 |---|---|---|
-| 1 TB | 922 GiB | 53 GiB too small |
-| 2 TB | 1,844 GiB | 869 GiB, enough to update any file |
+| 1 TB | 922 GiB | 97 GiB too small |
+| 2 TB | 1,844 GiB | 825 GiB, enough to update any file |
 
 Updating a file means downloading it whole beside the old one. AI models aren't counted.
+
+## wikiHow
+
+World Possible, a nonprofit, lists a copy from March 2023 in its RACHEL library: 46.8 GB, nearly 70,000 illustrated articles. No newer copy is known. It is a RACHEL package, so it has to be converted before the search can read it.
+
+- **Whether wikiHow allows this copy is unknown.** Kiwix deleted its own copies around the end of 2024 because wikiHow asked it to (its post of January 2025).
+- **License:** part is Creative Commons and part is all rights reserved, with nothing to tell them apart, by Kiwix's account.
+- **If a deck is sold:** it has to come out.
 
 ## Studies
 
@@ -73,7 +82,6 @@ Videos and maps can be browsed. Only their titles can be searched. PhET's simula
 
 ## Left out
 
-- **wikiHow:** there is no permitted offline copy. Kiwix deleted its files around the end of 2024 because wikiHow asked it to, and says they aren't coming back (its post of January 2025). World Possible still lists a copy from March 2023. Whether wikiHow allows that one is unknown, so don't add steps for getting it. iFixit, home improvement Q&A, Appropedia and the everyday living Q&A cover some of the same ground.
 - **WikiMed:** its articles come from MDWiki and Wikipedia, and both are in.
 - **OpenStax:** college level, and similar books are already in.
 - **Wikipedia for Schools:** a selection of what full Wikipedia has.

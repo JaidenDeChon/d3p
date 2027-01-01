@@ -14,7 +14,7 @@ Jaiden's design. Facts, fit and prices are in [the hardware pages](../hardware/R
 Jaiden named a Mac mini, and as another example a Raspberry Pi with an AI board plus a graphics card. This is a leaning, given before anyone checked prices.
 
 - **Basis:** Jaiden's idea
-- **Conflict:** a Mac mini only takes wall power. See [Q-3](../open-questions.md#q-3-how-to-power-the-computer).
+- **Later:** choosing [an inverter](#hw-13-a-small-inverter-powers-the-mac-mini) for it points to the Mac mini, though the exact model isn't picked.
 
 > "get like a Mac Mini as the small computer that goes inside of the thing. [...] or a comparable computer"
 
@@ -86,3 +86,12 @@ About 13 inches and bright. A screen readable in direct sun was discussed and pa
 - **Conflict:** only about 2 inches are left there. See [Q-5](../open-questions.md#q-5-where-the-trackpad-goes).
 
 > "Beside. That's why I picked a 65 and not something bigger."
+
+## HW-13 A small inverter powers the Mac mini
+
+It sits in the case and turns battery power into the wall power the Mac needs, so the Mac stays unmodified.
+
+- **Basis:** Jaiden's choice among three options, the others being a Mac converted to 12 volts and a USB-C mini PC
+- **Conflict:** no inverter that fits has been found yet. See [W-16](../work-items.md#w-16-find-an-inverter-that-fits).
+
+> "Small inverter in the case"

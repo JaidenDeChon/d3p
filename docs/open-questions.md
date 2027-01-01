@@ -5,14 +5,12 @@ Each one waits for Jaiden. **Our pick** is Claude's and decides nothing. Ask one
 | Id | Question | Holds up |
 |---|---|---|
 | [Q-2](#q-2-how-much-of-pretty-wiki-goes-into-the-new-app) | How much of Pretty Wiki goes into the new app? | Setting up the app |
-| [Q-3](#q-3-how-to-power-the-computer) | How to power the computer? | Which computer, battery size, budget |
 | [Q-4](#q-4-how-to-handle-the-budget) | How to handle the budget? | Any purchase |
 | [Q-5](#q-5-where-the-trackpad-goes) | Where does the trackpad go? | The layout inside the case |
 | [Q-6](#q-6-how-much-solar) | How much solar? | Which panel |
 | [Q-7](#q-7-buy-a-2-tb-drive) | Buy a 2 TB drive? | Loading the rest of the library |
 | [Q-8](#q-8-keep-the-four-bundles-with-no-stated-source) | Keep the four bundles with no stated source? | Nothing |
 | [Q-9](#q-9-which-license-for-this-repo) | Which license for this repo? | Anyone else legally using the code |
-| [Q-11](#q-11-what-to-do-about-wikihow) | What to do about wikiHow? | Nothing |
 
 ## Q-2 How much of Pretty Wiki goes into the new app
 
@@ -23,16 +21,6 @@ It is a new app ([PRD-7](decisions/product.md#prd-7-one-new-app-that-combines-ev
 3. **Take only ideas:** write the reading view fresh.
 
 **Our pick:** start the reader, sidebar and Command K search from Pretty Wiki's, and leave Pretty Wiki a separate app. Answering questions is a different part, see [P-22](proposals.md#p-22-the-parts-underneath).
-
-## Q-3 How to power the computer
-
-A new Mac mini is $899 and only takes wall power.
-
-1. **Small inverter:** the Mac stays unmodified. About 4.4 hours of nonstop answers (estimate). No inverter that fits the space has been found yet.
-2. **Mac converted to 12 volts:** about 5 hours (estimate). It voids the warranty, and the one conversion service found is sold out.
-3. **USB-C mini PC instead:** runs straight from the battery and answers more slowly. About $1,255 with 1 TB of storage inside, against about $975 for the Mac and an inverter with 256 GB.
-
-**Our pick:** the inverter. More in [The computer](hardware/facts.md#the-computer).
 
 ## Q-4 How to handle the budget
 
@@ -67,7 +55,7 @@ One 100-watt panel fills the battery in a day but can't run the deck day and nig
 
 ## Q-7 Buy a 2 TB drive
 
-The planned library needs 975 GiB (1.05 TB) with its index files. 1 TB is too small, and 2 TB leaves about 869 GiB free. AI models aren't counted. No 2 TB drive has been picked or priced.
+The planned library needs 1,019 GiB (1.09 TB) with its index files. 1 TB is too small, and 2 TB leaves about 825 GiB free. AI models aren't counted. No 2 TB drive has been picked or priced.
 
 **Our pick:** 2 TB. Buying it is Jaiden's call.
 
@@ -93,15 +81,6 @@ What bears on it: `library-search` and two of the Python tools use libzim, which
 
 **Our pick:** GPL-3.0, for both repos. The plans and guides could use CC BY-SA 4.0. This isn't legal advice.
 
-## Q-11 What to do about wikiHow
-
-Jaiden wanted it once there's a bigger drive ([LIB-6](decisions/library.md#lib-6-wikihow-waits-for-the-new-drive)). [No permitted offline copy exists](library/README.md#left-out).
-
-1. **Leave it out:** other sources cover some of the same ground.
-2. **Ask wikiHow for permission.**
-
-**Our pick:** leave it out.
-
 ## Floated, not asked
 
 - **Maps as their own project.** Jaiden wondered about it on 2026-12-31. For now they stay with the reference material.
@@ -112,4 +91,6 @@ Jaiden wanted it once there's a bigger drive ([LIB-6](decisions/library.md#lib-6
 Ids that are no longer open, so they aren't used again. Write each as `- **Q-1**, what it asked: where the answer went.`
 
 - **Q-1**, which chat sample to build on: Nuxt UI, [UI-28](decisions/interface.md#ui-28-nuxt-ui-made-to-feel-like-swiftui).
+- **Q-3**, how to power the computer: a small inverter, [HW-13](decisions/hardware.md#hw-13-a-small-inverter-powers-the-mac-mini).
 - **Q-10**, whether `library-search` should stay private: it is public.
+- **Q-11**, what to do about wikiHow: it counts as available, [LIB-13](decisions/library.md#lib-13-wikihow-counts-as-available).
