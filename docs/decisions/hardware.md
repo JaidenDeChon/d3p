@@ -92,6 +92,6 @@ About 13 inches and bright. A screen readable in direct sun was discussed and pa
 It sits in the case and turns battery power into the wall power the Mac needs, so the Mac stays unmodified.
 
 - **Basis:** Jaiden's choice among three options, the others being a Mac converted to 12 volts and a USB-C mini PC
-- **Which one:** [a Mean Well that fits behind the Mac](../hardware/facts.md#the-inverter) was found. It hasn't been bought.
+- **Conflict:** [none is confirmed yet](../hardware/facts.md#the-inverter) that both fits and accepts a full 18650 pack. See [W-16](../work-items.md#w-16-find-an-inverter-that-fits).
 
 > "Small inverter in the case"

@@ -15,7 +15,7 @@ This prices [Jaiden's design](../decisions/hardware.md) as it stands, with a Mac
 | 28 Samsung 35E cells | $154 | 18650 Battery Store |
 | USB-C charging board | $11.95 | DIY500AMP |
 | Protection board, fuses, holders, wire, voltage regulator, inverter box | $100 | Estimate |
-| Mean Well NTS-250P-112 inverter | $126.83 | [TRC Electronics](https://www.trcelectronics.com/products/mean-well-nts-250p-112), 5 in stock |
+| Inverter, [not settled](facts.md#the-inverter) | $126.83 | The price of one now ruled out, kept as a placeholder. With the Bestek the total drops by about $75. |
 | Rubber mounts | $15 | Estimate |
 | Hub and cables | $40 | Estimate |
 | 100 W folding solar panel | $102.99 | Amazon, seen in a FlexSolar review |
