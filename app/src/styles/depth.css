@@ -82,8 +82,10 @@
 [data-slot=base]:is(input):not([role=combobox]) { min-height: 2.75rem; padding-inline: 1.125rem; border-radius: var(--r-in); background: var(--curve), var(--tint-glass); box-shadow: var(--shine-top), var(--shine-low), 0 0 0 .7px var(--line-side) }
 .glass [data-slot=base]:is(input):not([role=combobox]), .field { border-radius: var(--r-in); background: var(--picked); box-shadow: none }
 [data-slot=base]:is(input):not([role=combobox]):focus, .field:focus-within { outline: 3px solid var(--ring); outline-offset: 0 }
-.field input { border-radius: inherit }
-:focus-visible:not(input, textarea, main) { outline-color: var(--ring) !important }
+.field input { border-radius: inherit } .glass .field input[data-slot=base] { padding-inline-start: 2.75rem; background: none } /* room for its icon */
+/* Text boxes show focus on the box around them, so only everything else gets this outline. Inside a menu or the sidebar it stays on the item. */
+:focus-visible:not(input, textarea, main) { outline: 3px solid var(--ring); outline-offset: 2px }
+:is([role^=menuitem], .side a, .side button):focus-visible { outline-offset: -3px }
 .glass.box:focus-within { outline: 3px solid var(--ring); outline-offset: 0 }
 
 /* The glow and the press belong to everything a person can press. press.ts finds those parts by what they are, so

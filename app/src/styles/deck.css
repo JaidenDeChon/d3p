@@ -74,7 +74,7 @@ main:focus-visible { outline: none !important }
 .top { display: grid; grid-template-columns: minmax(0, 1fr) min(34rem, 36%) minmax(0, 1fr); gap: 1rem; padding-inline: calc(var(--side) + var(--pad)) var(--pad) }
 .top > :last-child { justify-self: end }
 .lead { display: flex; align-items: center; gap: var(--pad); min-width: 0 }
-.crumbs { min-width: 0 } .crumbs ol { display: flex; align-items: center; min-width: 0; margin: 0; padding: 0; list-style: none } .crumbs li { display: flex; align-items: center; min-width: 0; flex: 0 1 auto } .crumbs li:not(.here) { flex-shrink: 4 }
+.crumbs { min-width: 0 } .crumbs ol { display: flex; align-items: center; min-width: 0; margin: 0; padding: 0; list-style: none } .crumbs li { display: flex; align-items: center; min-width: 0; flex: 0 1 auto } .crumbs li { min-width: 3.5rem } .crumbs .here { min-width: 4rem }
 .crumbs li:not(.here)::after { content: '/'; color: var(--mute) } 
 /* Links, so no button shape: quiet at rest, then the link color and an underline. The unseen ::before makes them 44 px tall to hit. */
 .crumbs a { position: relative; display: flex; min-width: 0; margin-inline: .375rem; padding-inline: .125rem; border-radius: .3em; color: var(--mute); cursor: pointer; text-decoration: underline transparent 1px; text-underline-offset: .2em; transition: color var(--fade), text-decoration-color var(--fade) }
@@ -102,8 +102,8 @@ main:focus-visible { outline: none !important }
 /* The words an answer came from */
 .cited { border-radius: .25rem; background: var(--mark); box-shadow: 0 0 0 .25rem var(--mark) }
 
-.letters { display: flex; flex-wrap: wrap; margin-bottom: 1rem }
+.letters { display: flex; flex-wrap: wrap; margin-bottom: 1rem } .letters .btn:not(:first-child) { padding-inline: 0 }
 .stuck { height: 100vh; display: grid; place-content: center; justify-items: center; gap: 1rem; font-size: 1.25rem }
-@media (max-width: 48rem) { .foot .long, .find kbd { display: none } .crumbs li:not(.here) { display: none } .top { grid-template-columns: minmax(0, 1fr) auto auto; gap: var(--pad) } .find { width: 2.75rem; padding: 0 !important; justify-content: center } .find > span:not(.glow, .plane) { display: none } }
+@media (max-width: 48rem) { .foot .long, .find kbd { display: none } .crumbs li:not(.here) { display: none } .top { grid-template-columns: minmax(0, 1fr) auto auto; gap: var(--pad) } .find { width: 2.75rem; padding: 0 !important; justify-content: center; color: var(--ink) } .find > span:not(.glow, .plane) { display: none } }
 /* The shelf is enough to go back to when there isn't room for the whole way. */
 @media (max-width: 90rem) { .crumbs li:nth-last-child(n + 3) { display: none } }

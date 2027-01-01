@@ -1,5 +1,5 @@
 /** The room there is, the sidebar, scrolling, and what screen readers are told. */
-import { nextTick, onBeforeUnmount, onMounted, ref } from 'vue'
+import { nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 
 const ROOMY_REM = 62
 const DEFAULT_REM_PX = 16
@@ -21,6 +21,8 @@ export function useScreen() {
     const now = window.innerWidth / rem >= ROOMY_REM
     if (now !== roomy.value) { roomy.value = now; sideOpen.value = now }
   }
+  // What floats over the page lines up with what scrolls under it, which the scroll bar makes narrower.
+  watch(scroller, (page) => { if (page) document.documentElement.style.setProperty('--scrollbar', `${page.offsetWidth - page.clientWidth}px`) })
   const watcher = new MutationObserver(measure)
   onMounted(() => {
     measure()

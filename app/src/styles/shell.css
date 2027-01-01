@@ -12,7 +12,7 @@
 .side { position: absolute; z-index: 20; left: .75rem; top: .75rem; bottom: calc(var(--foot) + .75rem); width: 15rem; padding: .625rem; border-radius: 1.5rem; overflow-y: auto; transition: transform var(--move), visibility var(--move) }
 .closed .side { transform: translateX(calc(-100% - 1rem)); visibility: hidden }
 .side h2 { margin: 1rem .75rem .25rem; font-size: .875rem; font-weight: 500; color: var(--mute) }
-.dock { position: absolute; z-index: 10; bottom: calc(var(--foot) + .75rem); left: calc(var(--side) + 1rem); right: 1rem; transition: left var(--move) }
+.dock { position: absolute; z-index: 10; bottom: calc(var(--foot) + .75rem); left: calc(var(--side) + 1rem); right: calc(1rem + var(--scrollbar, 0px)); transition: left var(--move) }
 .foot { position: absolute; z-index: 15; inset: auto 0 0; height: var(--foot); display: flex; align-items: center; gap: 1rem; padding: 0 1rem; font-size: .875rem; font-weight: 500; background: var(--solid); border-top: var(--edge); overflow-x: auto; white-space: nowrap }
 .foot span { display: inline-flex; align-items: center; gap: .4rem }
 
@@ -31,6 +31,7 @@
 .replies { display: flex; flex-wrap: wrap; gap: .5rem }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem }
 .problem { font-size: .9375rem; color: var(--mute) }
-.starts { display: flex; flex-wrap: wrap; justify-content: center; gap: .625rem; margin-top: 1.5rem }
+.starts { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--pad); margin-top: 1.5rem }
+@media (min-width: 64rem) { .starts { margin-inline: -2rem } } /* room for all six on one line */
 .article { font-size: 1.1875rem; line-height: 1.6 } .article h2 { margin: 0 0 .25rem; font-size: 2.25rem; line-height: 1.15; letter-spacing: -.02em; font-weight: 700 } .article .shelf { margin: 0 0 1.5rem; color: var(--mute); font-size: 1rem } .article p { margin: 0 0 1rem }
 .preview h3 { margin: 0 0 .25rem; font-size: 1.375rem; line-height: 1.2; font-weight: 650 } .preview p { margin: .75rem 0 0 } .preview .shelf { margin: 0; color: var(--mute); font-size: .9375rem }

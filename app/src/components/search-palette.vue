@@ -10,7 +10,7 @@ import { KIND, SHELVES, shelf } from '../shelves'
 import IconTile from './icon-tile.vue'
 import MarkedText from './marked-text.vue'
 
-interface Row { key: string, title: string, icon: string, note: string, passage: string, from: string, open: () => void }
+interface Row { key: string, title: string, icon: string, note: string, passage: string, /** What the panel shows, when it isn't the passage. */ preview?: string, from: string, open: () => void }
 
 const d = deck()
 const MOST_KEPT = 3
@@ -23,7 +23,7 @@ const { titles, hits, looking } = useLookup(query, computed(() => (scope.value =
 const has = (title: string) => title.toLowerCase().includes(query.value.trim().toLowerCase())
 /** Pages by title, pages by what they say, then favorites and chats. */
 const groups = computed(() => {
-  const pages = titles.value.map((p): Row => ({ key: p.id, title: p.title, icon: shelf(p.shelf).icon, note: KIND[p.kind], passage: '', from: p.collection, open: () => d.read(p) }))
+  const pages = titles.value.map((p): Row => ({ key: p.id, title: p.title, icon: shelf(p.shelf).icon, note: KIND[p.kind], passage: '', preview: hits.value.find(h => h.id === p.id)?.passage, from: p.collection, open: () => d.read(p) }))
   const passages = hits.value.map((p, i): Row => ({ key: `${p.id}-${i}`, title: p.title, icon: shelf(p.shelf).icon, note: KIND[p.kind], passage: p.passage, from: p.heading, open: () => d.read(p) }))
   const own = scope.value === 'all'
   const favorites = own ? d.me.favorites.filter(f => has(f.title)).slice(0, MOST_KEPT).map((f): Row => ({ key: `kept-${f.id}`, title: f.title, icon: 'star', note: '', passage: '', from: '', open: () => d.openFavorite(f) })) : []
@@ -56,7 +56,7 @@ const onHighlight = (now: { value: object } | undefined) => { lit.value = (now?.
       </UCommandPalette>
       <UButton icon="i-lucide-x" class="absolute top-(--pad) right-(--pad)" aria-label="Close search" @click="d.searching = false" />
       <aside class="beside hidden @3xl:block" aria-label="Preview">
-        <div v-if="lit" class="preview"><h3>{{ lit.title }}</h3><p v-if="lit.from" class="shelf">{{ lit.from }}</p><p v-if="lit.passage"><MarkedText :text="lit.passage" :query="query" /></p></div>
+        <div v-if="lit" class="preview"><h3>{{ lit.title }}</h3><p v-if="lit.from" class="shelf">{{ lit.from }}</p><p v-if="lit.preview ?? lit.passage"><MarkedText :text="lit.preview ?? lit.passage" :query="query" /></p></div>
       </aside>
     </template>
   </UModal>
