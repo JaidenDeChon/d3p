@@ -37,7 +37,7 @@ const save = () => { if (ready.value) d.add(name.value.trim(), locked.value ? pi
   <UModal v-model:open="locking" :title="d.unlocking ? `${d.unlocking.name}'s PIN` : 'PIN'" description="Enter the PIN" :ui="{ ...modal, description: 'sr-only' }">
     <template #body>
       <div class="flex flex-col items-center gap-4">
-        <UPinInput v-model="digits" type="number" mask autofocus size="xl" :length="PIN_LENGTH" :ui="{ base: 'size-14 text-2xl' }" aria-label="PIN" @complete="check" />
+        <UPinInput v-model="digits" type="number" mask autofocus size="xl" :length="PIN_LENGTH" :ui="{ root: 'gap-(--pad)', base: 'size-14 text-2xl' }" aria-label="PIN" @complete="check" />
         <p class="guess min-h-7" role="alert">{{ problem }}</p>
       </div>
     </template>
@@ -47,7 +47,7 @@ const save = () => { if (ready.value) d.add(name.value.trim(), locked.value ? pi
       <form class="flex flex-col gap-4" @submit.prevent="save">
         <UInput v-model="name" autofocus size="xl" placeholder="Name" aria-label="Name" :ui="{ base: 'min-h-12 text-lg' }" />
         <USwitch v-model="locked" size="xl" label="Lock with a PIN" :ui="{ root: 'min-h-11 items-center', label: 'text-lg' }" />
-        <UPinInput v-if="locked" v-model="digits" type="number" size="xl" :length="PIN_LENGTH" :ui="{ base: 'size-14 text-2xl' }" aria-label="New PIN" />
+        <UPinInput v-if="locked" v-model="digits" type="number" size="xl" :length="PIN_LENGTH" :ui="{ root: 'gap-(--pad)', base: 'size-14 text-2xl' }" aria-label="New PIN" />
         <UButton type="submit" block color="primary" variant="solid" :disabled="!ready">Save</UButton>
       </form>
     </template>

@@ -18,13 +18,13 @@ const nav = computed(() => [
 ])
 const people = computed(() => [
   d.people.map(p => ({ label: p.name, color: p.color, slot: 'person' as const, locked: p.locked, type: 'checkbox' as const, checked: p.id === d.me.id, onSelect: () => d.pick(p) })),
-  [{ label: 'Add a person', icon: 'i-lucide-user-plus', onSelect: () => { d.adding = true } }],
+  [{ label: 'Add a person', icon: 'i-lucide-user-plus', class: 'ps-3!', onSelect: () => { d.adding = true } }],
 ])
 </script>
 
 <template>
   <div class="side glass" :style="!d.roomy && d.sideOpen ? { transform: 'none', visibility: 'visible' } : undefined">
-    <UDropdownMenu :items="people" size="xl" :content="{ align: 'start' }" :ui="{ content: 'w-60' }">
+    <UDropdownMenu :items="people" size="xl" :content="{ align: 'start' }" :ui="{ content: 'w-(--reka-dropdown-menu-trigger-width)' }">
       <UButton block trailing-icon="i-lucide-chevron-down" class="justify-start mb-1" :aria-label="`Profile: ${d.me.name}`"><span class="face" aria-hidden="true" :style="{ background: d.me.color }">{{ d.me.name[0] }}</span><span class="flex-1 text-left truncate">{{ d.me.name }}</span></UButton>
       <template #person-leading="{ item }"><span class="face" aria-hidden="true" :style="{ background: (item as any).color }">{{ (item as any).label[0] }}</span></template>
       <template #person-label="{ item }">{{ (item as any).label }}<span v-if="(item as any).locked" class="text-muted font-normal"> PIN</span></template>

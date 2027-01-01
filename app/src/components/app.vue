@@ -74,6 +74,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', keys))
         </UButton>
         <ThemeMenu />
       </header>
+      <div v-if="!d.roomy && d.sideOpen" class="away" @click="d.sideOpen = false" />
       <SideBar />
       <main id="content" :ref="(el) => { d.scroller = el as HTMLElement }" class="scroll" :class="{ bare: d.at.place === 'ask' && !d.talk.turns.length, graph: d.at.place === 'graph', middle: d.at.place === 'library' }" tabindex="-1">
         <Transition name="page" @before-leave="pin">

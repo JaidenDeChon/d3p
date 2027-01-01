@@ -42,9 +42,10 @@ function save() {
     <div class="bar">
       <form v-if="naming" ref="box" class="flex gap-2" @submit.prevent="save" @keydown.esc.stop="naming = false"><UInput v-model="name" size="xl" placeholder="Folder name" aria-label="Folder name" :ui="{ base: 'min-h-11' }" /><UButton type="submit" color="primary" variant="solid">Save</UButton></form>
       <UButton v-else icon="i-lucide-folder-plus" class="-ms-3" @click="start">New folder</UButton>
-      <span class="flex-1" />
-      <UDropdownMenu :items="sorts" size="xl" :content="{ align: 'end' }"><UButton icon="i-lucide-arrow-up-down" :aria-label="`Sort: ${sort}`">{{ sort }}</UButton></UDropdownMenu>
-      <UDropdownMenu :items="filters" size="xl" :content="{ align: 'end' }"><UButton icon="i-lucide-list-filter" :aria-label="`Show: ${filter}`">{{ filter }}</UButton></UDropdownMenu>
+      <div class="ms-auto flex gap-(--pad)">
+        <UDropdownMenu :items="sorts" size="xl" :content="{ align: 'end' }"><UButton icon="i-lucide-arrow-up-down" :aria-label="`Sort: ${sort}`">{{ sort }}</UButton></UDropdownMenu>
+        <UDropdownMenu :items="filters" size="xl" :content="{ align: 'end' }"><UButton icon="i-lucide-list-filter" :aria-label="`Show: ${filter}`">{{ filter }}</UButton></UDropdownMenu>
+      </div>
     </div>
     <template v-for="g in groups" :key="g.folder">
       <h2 v-if="g.folder" class="folder">{{ g.folder }}</h2>

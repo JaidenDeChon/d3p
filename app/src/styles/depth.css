@@ -45,6 +45,8 @@
   --picked: rgb(255 255 255 / .09);                                         /* [A] */
 }
 
+[role=option][data-highlighted]::before { background: var(--picked) !important }
+
 /* One piece of glass */
 .glass, .b-outline { background: var(--curve), var(--tint-glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border: 0; box-shadow: var(--shine-top), var(--shine-low), var(--drop) }
 .glass:hover, .b-outline:hover { background: var(--curve), var(--tint-glass) }
@@ -59,6 +61,8 @@
 .side.glass { inset: 0 auto var(--foot) 0; width: var(--side-width); padding: var(--pad); border-radius: 0; overflow: hidden; background: color-mix(in srgb, var(--bg) 80%, transparent); box-shadow: var(--drop-side) }
 .shell { --side-width: 16.5rem }
 .side.glass::after { display: none }
+/* On a small screen the sidebar covers the page, so pressing anywhere beside it puts it away. */
+.away { position: absolute; inset: 0 0 var(--foot); z-index: 19; background: var(--veil) }
 .closed .side.glass { box-shadow: none }
 .side [data-active]::before { background: var(--picked) !important; box-shadow: none; border-radius: 1.375rem }
 .side [aria-current], .side [data-active] { color: var(--acc) }
@@ -79,10 +83,10 @@
 .steps.well { -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur) }
 
 /* Places to type. On the page they are glass. Inside glass they are a flat, quiet fill, because glass never holds glass. */
-[data-slot=base]:is(input):not([role=combobox]) { min-height: 2.75rem; padding-inline: 1.125rem; border-radius: var(--r-in); background: var(--curve), var(--tint-glass); box-shadow: var(--shine-top), var(--shine-low), 0 0 0 .7px var(--line-side) }
+[data-slot=base]:is(input):not([role=combobox]) { min-height: 2.75rem; padding-inline: 1.125rem; border-radius: var(--r-in); background: var(--curve), var(--tint-glass); box-shadow: var(--shine-top), var(--shine-low), 0 0 0 .7px color-mix(in srgb, var(--line-side) 45%, transparent), var(--drop) }
 .glass [data-slot=base]:is(input):not([role=combobox]), .field { border-radius: var(--r-in); background: var(--picked); box-shadow: none }
 [data-slot=base]:is(input):not([role=combobox]):focus, .field:focus-within { outline: 3px solid var(--ring); outline-offset: 0 }
-.field input { border-radius: inherit } .glass .field input[data-slot=base] { padding-inline-start: 2.75rem; background: none } /* room for its icon */
+.field input { border-radius: inherit } .glass .field input[data-slot=base] { padding-inline-start: 2.75rem; background: none; outline: none } /* room for its icon */
 /* Text boxes show focus on the box around them, so only everything else gets this outline. Inside a menu or the sidebar it stays on the item. */
 :focus-visible:not(input, textarea, main) { outline: 3px solid var(--ring); outline-offset: 2px }
 :is([role^=menuitem], .side a, .side button):focus-visible { outline-offset: -3px }

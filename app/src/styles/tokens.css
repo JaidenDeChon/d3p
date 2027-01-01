@@ -22,7 +22,7 @@
 html, body { margin: 0; height: 100% }
 body { background: var(--bg); color: var(--ink); font-family: var(--font); line-height: 1.5; transition: background-color var(--fade), color var(--fade) }
 .glass { background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border: var(--edge); box-shadow: var(--shade) }
-mark { background: var(--mark); color: inherit; border-radius: .2em }
+mark { background: var(--mark); color: var(--ink); border-radius: .2em }
 .hidden-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
 @media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition-duration: 0s !important; animation-duration: 0s !important } }
 @media (forced-colors: active) { .glass { background: Canvas; backdrop-filter: none } }

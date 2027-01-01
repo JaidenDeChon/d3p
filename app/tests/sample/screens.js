@@ -95,7 +95,7 @@ const SCREENS = {
   'oled': async () => { await pick('Theme', 'OLED'); await answer() },
   'contrast-light': async () => { await pick('Theme', 'High contrast light'); await answer() },
   'contrast-dark': async () => { await pick('Theme', 'High contrast dark'); await answer() },
-  'big-text': async () => { await pick('Text size', '200%'); await answer() },
+  'big-text': async () => { await pick('Text size', '200%'); await readAboutWater() },
 }
 
 const screen = new URLSearchParams(location.search).get('screen')
