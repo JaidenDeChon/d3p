@@ -2,7 +2,7 @@
 
 The cyberdeck: a Pelican case with a computer, screen, keyboard and battery inside.
 
-**Status, 2026-12-31:** Jaiden's design is written down and checked against real parts. Every choice that didn't work has been settled, and the parts come to about $1,500. Nothing has been bought.
+**Status, 2026-12-31:** Jaiden's design is written down and checked against real parts. Every choice that didn't work has been settled, and the parts come to about $1,530. Nothing has been bought.
 
 Jaiden designs this part and Claude assists ([PRD-6](../decisions/product.md#prd-6-jaiden-designs-the-build-claude-assists)).
 

@@ -21,7 +21,7 @@ It is a new app ([PRD-7](decisions/product.md#prd-7-one-new-app-that-combines-ev
 
 ## Q-7 Buy a 2 TB drive
 
-The planned library needs 1,019 GiB (1.09 TB) with its index files. 1 TB is too small, and 2 TB leaves about 825 GiB free. AI models aren't counted. A 2 TB Kingston XS1000 was $349.50 on 2026-12-31 ([Parts and prices](hardware/parts.md)). It is counted in the $1,500 for the parts.
+The planned library needs 1,019 GiB (1.09 TB) with its index files. 1 TB is too small, and 2 TB leaves about 825 GiB free. AI models aren't counted. A 2 TB Kingston XS1000 was $349.50 on 2026-12-31 ([Parts and prices](hardware/parts.md)). It is counted in the $1,530 for the parts.
 
 **Our pick:** 2 TB. Buying it is Jaiden's call.
 

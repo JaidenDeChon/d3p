@@ -5,7 +5,7 @@ Jaiden's design. Facts, fit and prices are in [the hardware pages](../hardware/R
 ## HW-1 A budget of about $1,500
 
 - **Basis:** Jaiden's idea
-- **Fits:** the rest of the parts come to about $1,500, because the deck uses [a Mac Jaiden already has](#hw-14-the-deck-uses-a-mac-mini-jaiden-already-has).
+- **Nearly fits:** the rest of the parts come to about $1,530, because the deck uses [a Mac Jaiden already has](#hw-14-the-deck-uses-a-mac-mini-jaiden-already-has).
 
 > "I'm thinking like a $1,500 budget."
 
@@ -95,7 +95,7 @@ It sits in the case and turns battery power into the wall power the Mac needs, s
 
 ## HW-14 The deck uses a Mac mini Jaiden already has
 
-It goes in the finished deck and stays there, so there is no new computer to buy. [The other parts](../hardware/parts.md) come to about $1,500.
+It goes in the finished deck and stays there, so there is no new computer to buy. [The other parts](../hardware/parts.md) come to about $1,530.
 
 - **Basis:** Jaiden's choice among three options, the others being building in stages and raising the budget. It settles the budget. It isn't a yes to buy any part.
 - **Not said:** which Mac. The [fit, battery life](../hardware/facts.md#the-computer) and [models](../models.md) depend on it, see [W-21](../work-items.md#w-21-note-which-mac-it-is).
@@ -114,7 +114,8 @@ The case stays the Pelican 1450. It [fits on paper](../hardware/facts.md#fit-in-
 
 A 100-watt panel charges the battery by day for use at night. In winter it can't also run the deck by day.
 
-- **Basis:** Jaiden's choice among three options, the others being two panels (about $1,710 for the whole deck) and solar later (about $1,300)
+- **Basis:** Jaiden's choice among three options, the others being two panels and solar later
+- **Cost found later:** the choice was made with the whole deck at about $1,500. The panel that suits the charger costs more, which makes it about $1,530.
 - **Needs:** [a solar charger](../hardware/facts.md#battery-life-and-solar) made for this battery, which the first parts list had missed
 
 > "One panel"
