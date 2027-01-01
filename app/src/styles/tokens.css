@@ -1,0 +1,30 @@
+@font-face { font-family: Geist; src: url(./geist.woff2) format('woff2'); font-weight: 100 900; font-display: swap }
+
+/* Six themes. Glass is only for what floats: sidebar, header, ask box and search. Content sits plainly on the page. */
+:root {
+  --font: Geist, ui-sans-serif, system-ui, sans-serif;
+  --move: 300ms cubic-bezier(.2, .8, .2, 1);
+  --fade: 100ms linear;
+  --aid: #00703c; --aid-ink: #ffffff;
+}
+:root, :root[data-theme=light] { color-scheme: light; --bg: #ffffff; --ink: #17191d; --mute: #4d535c; --acc: #1447e6; --acc-ink: #ffffff; --pane: 245 246 248; --solid: #f3f4f6; --line: #d9dce1; --tint: #e6e8eb; --warn: #9a3412; --mark: #ffe58a; --metal: #8b929d; --metal-soft: #dfe3e8; --shade: 0 .5rem 2rem rgb(20 28 44 / .13) }
+:root[data-theme=sepia] { color-scheme: light; --bg: #f6ecda; --ink: #33261a; --mute: #60492f; --acc: #8a3f0e; --acc-ink: #ffffff; --pane: 252 246 234; --solid: #fcf6ea; --line: #dccdb3; --tint: #e9dcc4; --warn: #8c2f0c; --mark: #f3cf74; --metal: #94836e; --metal-soft: #e2d5bf; --shade: 0 .5rem 2rem rgb(70 48 24 / .16) }
+:root[data-theme=dark] { color-scheme: dark; --bg: #121417; --ink: #f1f2f4; --mute: #b4bac3; --acc: #8fb0ff; --acc-ink: #0b1220; --pane: 40 44 51; --solid: #1f2328; --line: #383d45; --tint: #343941; --warn: #ffb087; --mark: #6b5310; --metal: #9aa1ad; --metal-soft: #3b414b; --shade: 0 .5rem 2rem rgb(0 0 0 / .45) }
+:root[data-theme=oled] { color-scheme: dark; --bg: #000000; --ink: #e8eaed; --mute: #adb3bd; --acc: #8fb0ff; --acc-ink: #0b1220; --pane: 26 28 32; --solid: #0c0d0f; --line: #2e3238; --tint: #25282e; --warn: #ffb087; --mark: #5c470c; --metal: #858c97; --metal-soft: #262a30; --shade: 0 0 0 1px rgb(255 255 255 / .06) }
+:root[data-theme=contrast-light] { color-scheme: light; --bg: #ffffff; --ink: #000000; --mute: #000000; --acc: #0026b3; --acc-ink: #ffffff; --pane: 255 255 255; --solid: #ffffff; --line: #000000; --tint: #d6d6d6; --warn: #8a0f00; --mark: #ffe14d; --metal: #444a54; --metal-soft: #c9ced6; --aid: #00562e; --shade: none }
+:root[data-theme=contrast-dark] { color-scheme: dark; --bg: #000000; --ink: #ffffff; --mute: #ffffff; --acc: #ffd60a; --acc-ink: #000000; --pane: 0 0 0; --solid: #000000; --line: #ffffff; --tint: #3a3a3a; --warn: #ffd60a; --mark: #6b5200; --metal: #c6ccd6; --metal-soft: #4a515c; --aid: #00562e; --shade: none }
+
+:root { --glass: rgb(var(--pane) / .82); --band: color-mix(in srgb, var(--bg) 84%, transparent); --blur: blur(1.5rem) saturate(1.6); --edge: 1px solid color-mix(in srgb, var(--line) 70%, transparent); --veil: color-mix(in srgb, var(--bg) 55%, transparent); --veil-blur: blur(.5rem) }
+:root[data-finish=simple] { --glass: var(--solid); --band: var(--bg); --blur: none; --edge: 1px solid var(--line); --veil: color-mix(in srgb, var(--bg) 80%, transparent); --veil-blur: none; --shade: none }
+:root[data-theme^=contrast] { --edge: 2px solid var(--line) }
+
+*, ::before, ::after { box-sizing: border-box }
+html, body { margin: 0; height: 100% }
+body { background: var(--bg); color: var(--ink); font-family: var(--font); line-height: 1.5; transition: background-color var(--fade), color var(--fade) }
+.glass { background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border: var(--edge); box-shadow: var(--shade) }
+/* Text boxes show focus on the box around them, so only everything else gets the outline. */
+:focus-visible:not(input, textarea) { outline: 3px solid var(--acc) !important; outline-offset: 2px !important }
+mark { background: var(--mark); color: inherit; border-radius: .2em }
+.hidden-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { transition-duration: 0s !important; animation-duration: 0s !important } }
+@media (forced-colors: active) { .glass { background: Canvas; backdrop-filter: none } }

@@ -1,0 +1,36 @@
+/* Where each part of the screen sits. */
+.shell { position: fixed; inset: 0; overflow: hidden; --side: 16.5rem; --foot: 2.25rem; --top: 4rem }
+.shell.closed { --side: 0rem }
+.skip { position: absolute; left: 1rem; top: -4rem; z-index: 60; padding: .75rem 1rem; border-radius: 1rem; background: var(--acc); color: var(--acc-ink) }
+.skip:focus { top: 1rem }
+.scroll { position: absolute; inset: 0 0 var(--foot); overflow-y: auto; padding: calc(var(--top) + 1rem) 1rem 9rem calc(var(--side) + 1rem); transition: padding-left var(--move); scrollbar-gutter: stable }
+.scroll.bare { display: grid; align-content: center; padding-bottom: 4rem }
+.column { width: 100%; max-width: 44rem; margin: 0 auto }
+.top { position: absolute; z-index: 10; inset: 0 0 auto; height: var(--top); display: flex; align-items: center; gap: .5rem; padding: 0 1rem 0 calc(var(--side) + .75rem); background: var(--band); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); transition: padding-left var(--move) }
+.top h1 { flex: 1; min-width: 0; margin: 0; font-size: 1.0625rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+:root[data-theme^=contrast] .top { border-bottom: var(--edge) }
+.side { position: absolute; z-index: 20; left: .75rem; top: .75rem; bottom: calc(var(--foot) + .75rem); width: 15rem; padding: .625rem; border-radius: 1.5rem; overflow-y: auto; transition: transform var(--move), visibility var(--move) }
+.closed .side { transform: translateX(calc(-100% - 1rem)); visibility: hidden }
+.side h2 { margin: 1rem .75rem .25rem; font-size: .875rem; font-weight: 500; color: var(--mute) }
+.dock { position: absolute; z-index: 10; bottom: calc(var(--foot) + .75rem); left: calc(var(--side) + 1rem); right: 1rem; transition: left var(--move) }
+.foot { position: absolute; z-index: 15; inset: auto 0 0; height: var(--foot); display: flex; align-items: center; gap: 1rem; padding: 0 1rem; font-size: .875rem; font-weight: 500; background: var(--solid); border-top: var(--edge); overflow-x: auto; white-space: nowrap }
+.foot span { display: inline-flex; align-items: center; gap: .4rem }
+
+.turn { display: flex; flex-direction: column; gap: 1.125rem; padding-bottom: 2.25rem }
+.lines { font-size: 1.1875rem; line-height: 1.5; display: flex; flex-direction: column; gap: .625rem }
+.lines p { margin: 0 }
+.lines .step { display: grid; grid-template-columns: 1.5rem minmax(0, 1fr) }
+.lines .step b { font-weight: 600; color: var(--mute) }
+.lines .warn { display: grid; grid-template-columns: 1.75rem minmax(0, 1fr); align-items: start; font-weight: 600; color: var(--warn) }
+.lines .warn svg { margin-top: .2em }
+.cite { font-size: .8125rem; font-weight: 600; color: var(--mute); vertical-align: .3em; margin-left: .2em }
+.dots { display: flex; gap: .4rem; padding: .5rem 0 } .dots i { width: .6rem; height: .6rem; border-radius: 50%; background: var(--mute); animation: breathe 1.2s ease-in-out infinite }
+.dots i:nth-child(2) { animation-delay: .15s } .dots i:nth-child(3) { animation-delay: .3s }
+@keyframes breathe { 50% { opacity: .25 } }
+.sources { display: flex; flex-wrap: wrap; gap: .5rem }
+.replies { display: flex; flex-wrap: wrap; gap: .5rem }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem }
+.problem { font-size: .9375rem; color: var(--mute) }
+.starts { display: flex; flex-wrap: wrap; justify-content: center; gap: .625rem; margin-top: 1.5rem }
+.article { font-size: 1.1875rem; line-height: 1.6 } .article h2 { margin: 0 0 .25rem; font-size: 2.25rem; line-height: 1.15; letter-spacing: -.02em; font-weight: 700 } .article .shelf { margin: 0 0 1.5rem; color: var(--mute); font-size: 1rem } .article p { margin: 0 0 1rem }
+.preview h3 { margin: 0 0 .25rem; font-size: 1.375rem; line-height: 1.2; font-weight: 650 } .preview p { margin: .75rem 0 0 } .preview .shelf { margin: 0; color: var(--mute); font-size: .9375rem }
