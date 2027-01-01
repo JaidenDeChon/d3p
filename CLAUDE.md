@@ -1,4 +1,4 @@
-# d3p
+# ddp
 
 An offline cyberdeck in a Pelican case: local AI models, an app for asking them questions, and a large reference library they answer from. Jaiden owns the project and makes the decisions.
 
@@ -38,6 +38,7 @@ Planning stage. The library search and some library tools exist. The app does no
 - Readable and maintainable beats clever. No magic numbers.
 - Names are kebab-case. Python modules use underscores, because Python can't import a hyphen.
 - The app is Vue and TypeScript.
+- Everything a person can press gets the glow and the sinking bounce by default ([UI-29](docs/decisions/interface.md#ui-29-everything-you-can-press-glows-and-sinks)).
 - Things that move take about 300 ms. Color changes and fades take about 100 ms.
 - A pull request that changes the UI shows before and after screenshots in its description, and Jaiden merges it.
 - Don't add a license to this repo until Jaiden picks one ([Q-9](docs/open-questions.md#q-9-which-license-for-this-repo)).

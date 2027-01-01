@@ -203,3 +203,20 @@ The app is built on Nuxt UI. A very detailed pass then makes all of it look and 
 - **Basis:** Jaiden's choice among four samples. Claude had suggested shadcn-vue.
 
 > "NuxtUI is def the strongest starting point here. We'll integrate a very detailed pass to get the entire thing looking and feeling just like modern SwiftUI interfaces. They do some cool things with border-adjacent light and shadow that give elements a lot of depth, especially when paired with gradients, transparencies, and effects on the elements when they're touched like a subtle dip as if they go inside the screen from the impact of the touch"
+
+## UI-29 Everything you can press glows and sinks
+
+Every interactive item gets both by default, menu items included, so nobody has to ask for it part by part.
+
+- **Glow:** a soft light under the pointer or finger. It stays on that item and off the rest of the menu, and clears when the finger lifts.
+- **Sink:** a press pushes the item into the screen, away from the person, and never out toward them. The bounce is a real spring, so pressing the left edge feels different from pressing the right.
+
+How strong each one is isn't settled. Jaiden is still adjusting the look.
+
+**Our reading, not Jaiden's words:** text boxes glow but don't sink, so the cursor stays still. The [simple look](#ui-10-a-simple-look-that-turns-itself-on) and reduced motion still apply.
+
+- **Basis:** Jaiden's idea
+
+> "The glow and bounce should apply to menu items since they're interactive. Let's make this a quality of interactive items going forward so I don't have to keep specifying in the future"
+
+> "If it were real, it wouldn't push back against the force of my finger, it would sink into the screen"

@@ -18,10 +18,11 @@ This prices [Jaiden's design](../decisions/hardware.md) as it stands, with [a Ma
 | Rubber mounts | $15 | Estimate |
 | Hub and cables | $40 | Estimate |
 | 100 W folding solar panel | $102.99 | Amazon, seen in a FlexSolar review |
+| Genasun GV-5-Li-16.7V [solar charger](facts.md#battery-life-and-solar) | $104 | [Sunforge](https://sunforgellc.com/product/gv-5/), its maker |
 | 2 TB library drive, Kingston XS1000 | $349.50 | Amazon, by a [price tracker](https://trackpin.co/p/B0CCQG7RS8) |
-| **Total** | **about $1,400** | within [the $1,500 budget](../decisions/hardware.md#hw-1-a-budget-of-about-1500) |
+| **Total** | **about $1,500** | right at [the $1,500 budget](../decisions/hardware.md#hw-1-a-budget-of-about-1500) |
 
-Without the solar panel and library drive, it is about $950.
+Without the solar panel, its charger and the library drive, it is about $950.
 
 ## Notes
 
