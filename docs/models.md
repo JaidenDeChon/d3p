@@ -1,6 +1,6 @@
 # Models
 
-No model has been chosen. Which ones fit depends on [the computer](hardware/facts.md#the-computer), a Mac mini Jaiden already has, and mostly on its memory.
+No model has been chosen. Which ones fit depends on [the computer](hardware/facts.md#the-computer), an M4 Mac mini with 16 GB of memory. Everything else running on it shares that memory, so a model has to leave room.
 
 Everything here was read or run on 2026-12-31.
 
