@@ -5,7 +5,7 @@ Jaiden's design. Facts, fit and prices are in [the hardware pages](../hardware/R
 ## HW-1 A budget of about $1,500
 
 - **Basis:** Jaiden's idea
-- **Conflict:** as designed, the parts come to about $2,300. See [Q-4](../open-questions.md#q-4-how-to-handle-the-budget).
+- **Fits:** the rest of the parts come to about $1,400, because the deck uses [a Mac Jaiden already has](#hw-14-the-deck-uses-a-mac-mini-jaiden-already-has).
 
 > "I'm thinking like a $1,500 budget."
 
@@ -14,7 +14,7 @@ Jaiden's design. Facts, fit and prices are in [the hardware pages](../hardware/R
 Jaiden named a Mac mini, and as another example a Raspberry Pi with an AI board plus a graphics card. This is a leaning, given before anyone checked prices.
 
 - **Basis:** Jaiden's idea
-- **Later:** choosing [an inverter](#hw-13-a-small-inverter-powers-the-mac-mini) for it points to the Mac mini, though the exact model isn't picked.
+- **Later:** choosing [an inverter](#hw-13-a-small-inverter-powers-the-mac-mini) for it pointed to the Mac mini, and it is now [one Jaiden already has](#hw-14-the-deck-uses-a-mac-mini-jaiden-already-has).
 
 > "get like a Mac Mini as the small computer that goes inside of the thing. [...] or a comparable computer"
 
@@ -95,3 +95,12 @@ It sits in the case and turns battery power into the wall power the Mac needs, s
 - **Which one:** [a Bestek](../hardware/facts.md#the-inverter) takes a full pack and fits on paper. It hasn't been bought or measured.
 
 > "Small inverter in the case"
+
+## HW-14 The deck uses a Mac mini Jaiden already has
+
+It goes in the finished deck and stays there, so there is no new computer to buy. The other parts come to about $1,400.
+
+- **Basis:** Jaiden's choice among three options, the others being building in stages and raising the budget. It settles the budget. It isn't a yes to buy any part.
+- **Not said:** which Mac. The [fit, battery life](../hardware/facts.md#the-computer) and [models](../models.md) depend on it, see [W-21](../work-items.md#w-21-note-which-mac-it-is).
+
+> "Use a Mac mini I have"

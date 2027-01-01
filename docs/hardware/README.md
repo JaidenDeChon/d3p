@@ -17,8 +17,9 @@ Jaiden designs this part and Claude assists ([PRD-6](../decisions/product.md#prd
 
 Ask one at a time, in this order.
 
-1. [How to handle the budget](../open-questions.md#q-4-how-to-handle-the-budget)
-2. [Where the trackpad goes](../open-questions.md#q-5-where-the-trackpad-goes)
-3. [How much solar](../open-questions.md#q-6-how-much-solar)
+1. [Where the trackpad goes](../open-questions.md#q-5-where-the-trackpad-goes)
+2. [How much solar](../open-questions.md#q-6-how-much-solar)
+
+The computer is [a Mac mini Jaiden already has](../decisions/hardware.md#hw-14-the-deck-uses-a-mac-mini-jaiden-already-has), but [which one](../work-items.md#w-21-note-which-mac-it-is) isn't written down yet. The sizes here assume the small one Apple has sold since late 2024.
 
 [The inverter](facts.md#the-inverter) fits only on paper so far, and has to be measured before the battery is built.

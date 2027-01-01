@@ -106,11 +106,11 @@ Pick something that shows the map file inside a web app. Say whether it can sear
 
 Jaiden leads this one ([PRD-6](decisions/product.md#prd-6-jaiden-designs-the-build-claude-assists)).
 
-- **Waits on:** W-20, [Q-5](open-questions.md#q-5-where-the-trackpad-goes), and Jaiden
+- **Waits on:** W-20, W-21, [Q-5](open-questions.md#q-5-where-the-trackpad-goes), and Jaiden
 
 ### W-19 Check prices again, then buy
 
-- **Waits on:** [Q-4](open-questions.md#q-4-how-to-handle-the-budget), and Jaiden's yes to each purchase
+- **Waits on:** Jaiden's yes to each purchase
 
 ### W-20 Measure the inverter
 
@@ -118,6 +118,13 @@ Its maker publishes no size, and older units shut off too early for a full pack.
 
 - **Waits on:** buying it, which needs Jaiden's yes
 - **Done when:** the size, the 17-volt limit on the label and the space its vents need are written down
+
+### W-21 Note which Mac it is
+
+The deck uses [a Mac mini Jaiden already has](decisions/hardware.md#hw-14-the-deck-uses-a-mac-mini-jaiden-already-has). Its size, memory, storage and power use decide the layout, the models and the battery life.
+
+- **Waits on:** Jaiden saying which one
+- **Done when:** the chip, memory, storage and size are written down, and the fit and battery figures are checked against them
 
 ## Finished
 
