@@ -17,6 +17,7 @@ const SESSION = 'person'
 const LONGEST_QUESTION = 2000
 const LONGEST_NAME = 40
 const LOCAL = new Set(['localhost', '127.0.0.1', '[::1]'])
+const PDF = 'application/pdf'
 const NOT_HERE = { error: 'not-found' }
 
 export interface Parts { library: Library, asking: Asking, people: People, screens: string, storage: string }
@@ -37,6 +38,13 @@ export function makeApp({ library, asking, people, screens, storage }: Parts) {
     const origin = c.req.header('origin')
     const own = LOCAL.has(new URL(c.req.url).hostname) && (!origin || LOCAL.has(new URL(origin).hostname))
     return own ? next() : c.json({ error: 'only-from-this-computer' }, 403)
+  })
+  // A file from the library is only ever looked at, so scripts inside one never run. A browser's own PDF reader
+  // can't open inside that limit, and it runs nothing that could reach this page.
+  app.use('/api/file/*', async (c, next) => {
+    await next()
+    if (c.res.headers.get('content-type') === PDF) c.res.headers.delete('content-security-policy')
+    else c.res.headers.set('content-security-policy', 'sandbox; default-src \'none\'; img-src \'self\'; style-src \'unsafe-inline\'')
   })
   // The page can load nothing from anywhere else, so nothing a library page holds can reach out.
   app.use(secureHeaders({ contentSecurityPolicy: { defaultSrc: ['\'self\''], styleSrc: ['\'self\'', '\'unsafe-inline\''], imgSrc: ['\'self\'', 'data:'], objectSrc: ['\'none\''], baseUri: ['\'none\''], formAction: ['\'self\''] } }))
@@ -65,8 +73,7 @@ export function makeApp({ library, asking, people, screens, storage }: Parts) {
   app.get('/api/file/:book/:path{.+}', (c) => {
     const file = library.file(c.req.param('book'), c.req.param('path'))
     if (!file) return c.json(NOT_HERE, 404)
-    // A file from the library is only ever looked at. Scripts inside one never run.
-    return c.body(new Uint8Array(file.data), 200, { 'content-type': file.type, 'content-security-policy': 'sandbox; default-src \'none\'; img-src \'self\'; style-src \'unsafe-inline\'', 'x-content-type-options': 'nosniff' })
+    return c.body(new Uint8Array(file.data), 200, { 'content-type': file.type })
   })
 
   app.get('/api/people', c => c.json({ people: people.list(), me: people.me(me(c)) }))

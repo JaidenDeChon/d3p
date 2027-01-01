@@ -69,7 +69,10 @@ export class Library {
   list(bookId: string, start: string, skip: number): PageList | null {
     const book = this.book(bookId)
     if (!book) return null
-    const range = start ? book.zim.findByTitle(start) : book.zim.iterByTitle()
+    // Titles nearly always start with a capital, and people rarely type one.
+    const capital = start.charAt(0).toUpperCase() + start.slice(1)
+    const typed = start ? book.zim.findByTitle(start) : book.zim.iterByTitle()
+    const range = typed.size ? typed : book.zim.findByTitle(capital)
     const pages: PageCard[] = []
     let at = skip
     for (const entry of range.offset(skip, range.size - skip)) {

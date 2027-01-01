@@ -17,7 +17,7 @@
   --drop-ink: rgb(var(--lo) / .03); --drop-big: 0 8px 40px rgb(var(--lo) / .1); --drop-side: 0 0 40px rgb(var(--lo) / .08); /* [A] */
   --picked: rgb(var(--lo) / .075);                                          /* [A] selected tab */
   --tinted-lip: .36;                                                        /* [A] blue Done button */
-  /* The glow, in Konsta UI's shape: one wide, even fade over the same 300 ms. Jaiden asked for it
+  /* The glow, in Konsta UI's shape: one wide, even fade over the same 300 ms. It was asked to be
      a bit fainter than Konsta's, which is .5 in light and .3 in dark. */
   --glow: .4; --glow-touch: .4; --glow-in: 300ms; --glow-out: 200ms;
   --row: var(--tint);
