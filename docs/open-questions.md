@@ -5,7 +5,6 @@ Each one waits for Jaiden. **Our pick** is Claude's and decides nothing. Ask one
 | Id | Question | Holds up |
 |---|---|---|
 | [Q-2](#q-2-how-much-of-pretty-wiki-goes-into-the-new-app) | How much of Pretty Wiki goes into the new app? | Setting up the app |
-| [Q-4](#q-4-how-to-handle-the-budget) | How to handle the budget? | Any purchase |
 | [Q-5](#q-5-where-the-trackpad-goes) | Where does the trackpad go? | The layout inside the case |
 | [Q-6](#q-6-how-much-solar) | How much solar? | Which panel |
 | [Q-7](#q-7-buy-a-2-tb-drive) | Buy a 2 TB drive? | Loading the rest of the library |
@@ -21,16 +20,6 @@ It is a new app ([PRD-7](decisions/product.md#prd-7-one-new-app-that-combines-ev
 3. **Take only ideas:** write the reading view fresh.
 
 **Our pick:** start the reader, sidebar and Command K search from Pretty Wiki's, and leave Pretty Wiki a separate app. Answering questions is a different part, see [P-22](proposals.md#p-22-the-parts-underneath).
-
-## Q-4 How to handle the budget
-
-As designed, the parts come to about $2,300, some $800 over [$1,500](decisions/hardware.md#hw-1-a-budget-of-about-1500).
-
-1. **Build in stages:** about $950 to start, with a Mac Jaiden owns standing in. The new Mac, solar panel and library drive come later. Until the drive goes in, there's no room for Wikipedia with pictures.
-2. **Use a Mac mini Jaiden already has:** about $1,400 for everything, and that Mac then lives in the case.
-3. **Raise the budget:** everything at once.
-
-**Our pick:** stages. More in [Parts and prices](hardware/parts.md).
 
 ## Q-5 Where the trackpad goes
 
@@ -55,7 +44,7 @@ One 100-watt panel fills the battery in a day but can't run the deck day and nig
 
 ## Q-7 Buy a 2 TB drive
 
-The planned library needs 1,019 GiB (1.09 TB) with its index files. 1 TB is too small, and 2 TB leaves about 825 GiB free. AI models aren't counted. A 2 TB Kingston XS1000 was $349.50 on 2026-12-31 ([Parts and prices](hardware/parts.md)). Whether to buy it now or later depends on [Q-4](#q-4-how-to-handle-the-budget).
+The planned library needs 1,019 GiB (1.09 TB) with its index files. 1 TB is too small, and 2 TB leaves about 825 GiB free. AI models aren't counted. A 2 TB Kingston XS1000 was $349.50 on 2026-12-31 ([Parts and prices](hardware/parts.md)). It is counted in the $1,400 for the parts.
 
 **Our pick:** 2 TB. Buying it is Jaiden's call.
 
@@ -99,5 +88,6 @@ Ids that are no longer open, so they aren't used again. Write each as `- **Q-1**
 
 - **Q-1**, which chat sample to build on: Nuxt UI, [UI-28](decisions/interface.md#ui-28-nuxt-ui-made-to-feel-like-swiftui).
 - **Q-3**, how to power the computer: a small inverter, [HW-13](decisions/hardware.md#hw-13-a-small-inverter-powers-the-mac-mini).
+- **Q-4**, how to handle the budget: a Mac mini Jaiden already has, [HW-14](decisions/hardware.md#hw-14-the-deck-uses-a-mac-mini-jaiden-already-has).
 - **Q-10**, whether `library-search` should stay private: it is public.
 - **Q-11**, what to do about wikiHow: it counts as available, [LIB-13](decisions/library.md#lib-13-wikihow-counts-as-available).

@@ -4,8 +4,10 @@ Read 2026-12-31. Estimates are Claude's own and marked. Some figures given aloud
 
 ## The computer
 
+It is [a Mac mini Jaiden already has](../decisions/hardware.md#hw-14-the-deck-uses-a-mac-mini-jaiden-already-has). These facts are for the small model sold since late 2024, 127 mm square. Older ones are 197 mm square, which with the 70 mm battery behind them is too deep for the 260 mm case. [Check which one it is](../work-items.md#w-21-note-which-mac-it-is) first.
+
 - **Power input:** the Mac mini takes only 100 to 240 volts from a wall, by Apple's specifications. Inside, its supply makes about 12.6 volts, by ChargerLAB's teardown, which is why a 12-volt conversion is possible. One service charges $249.95 for it, voids Apple's warranty and is sold out.
-- **Memory:** $899 buys 16 GB. 24 GB is $1,099 and 32 GB is $1,299, by a December price guide. It can't be added later. The $599 model from earlier is discontinued.
+- **Memory:** it can't be added later, so what the Mac has now decides which models run. A new one is $899 with 16 GB, $1,099 with 24 GB and $1,299 with 32 GB, by a December price guide.
 - **What it runs:** see [Models](../models.md#on-the-computers-looked-at).
 - **Power use:** Apple measures 4 W idle and 70 W at most. A reviewer saw the chip peak at about 38 W running a model. With the screen, keyboard and losses, about 61 to 72 W from the battery (estimate).
 - **Moving parts:** it has a fan.

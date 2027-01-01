@@ -1,6 +1,6 @@
 # Models
 
-No model has been chosen. Which ones fit depends on [the computer](hardware/facts.md#the-computer).
+No model has been chosen. Which ones fit depends on [the computer](hardware/facts.md#the-computer), a Mac mini Jaiden already has, and mostly on its memory.
 
 Everything here was read or run on 2026-12-31.
 
