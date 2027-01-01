@@ -109,7 +109,7 @@ USB-C alone would waste most of the solar panel's power. A socket through the sh
 
 ### P-20 A ready-made battery instead of a hand-built one
 
-It's the safest choice, but the one looked at runs about 3.4 hours of nonstop answers, short of the 4 to 6 in [HW-3](decisions/hardware.md#hw-3-four-to-six-hours-on-battery). Jaiden's design calls for [a pack built from 18650 cells](decisions/hardware.md#hw-4-the-battery-is-built-into-the-case-from-18650-cells). See [the comparison](hardware/battery-safety.md#the-ready-made-one).
+It's the safest choice, but the one looked at runs about 3.2 hours of nonstop answers, short of the 4 to 6 in [HW-3](decisions/hardware.md#hw-3-four-to-six-hours-on-battery). Jaiden's design calls for [a pack built from 18650 cells](decisions/hardware.md#hw-4-the-battery-is-built-into-the-case-from-18650-cells). See [the comparison](hardware/battery-safety.md#the-ready-made-one).
 
 ### P-21 The deck can run without its battery
 

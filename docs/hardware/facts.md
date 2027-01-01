@@ -7,9 +7,27 @@ Read 2026-12-31. Estimates are Claude's own and marked. Some figures given aloud
 - **Power input:** the Mac mini takes only 100 to 240 volts from a wall, by Apple's specifications. Inside, its supply makes about 12.6 volts, by ChargerLAB's teardown, which is why a 12-volt conversion is possible. One service charges $249.95 for it, voids Apple's warranty and is sold out.
 - **Memory:** $899 buys 16 GB. 24 GB is $1,099 and 32 GB is $1,299, by a December price guide. It can't be added later. The $599 model from earlier is discontinued.
 - **What it runs:** see [Models](../models.md#on-the-computers-looked-at).
-- **Power use:** Apple measures 4 W idle and 70 W at most. A reviewer saw the chip peak at about 38 W running a model. With the screen, keyboard and losses, about 61 to 69 W from the battery (estimate).
+- **Power use:** Apple measures 4 W idle and 70 W at most. A reviewer saw the chip peak at about 38 W running a model. With the screen, keyboard and losses, about 61 to 72 W from the battery (estimate).
 - **Moving parts:** it has a fan.
-- **A comparable one that runs off USB-C:** the Minisforum AI X1 Pro-370 takes 65 to 100 W over USB-C and costs $1,255 with 32 GB and 1 TB. It needs no inverter. Its 1 TB is too small for the whole library.
+- **A comparable one that runs off USB-C:** the Minisforum AI X1 Pro-370 takes 65 to 100 W over USB-C and costs $1,255 with 32 GB and 1 TB. It wouldn't need an inverter. Its 1 TB is too small for the whole library.
+
+## The inverter
+
+For [HW-13](../decisions/hardware.md#hw-13-a-small-inverter-powers-the-mac-mini), the [Bestek MRZ3011HU](https://www.bestek.com/products/bestek-300w-power-inverter-pure-sine-wave) takes a full battery and fits on paper. It hasn't been bought or measured.
+
+- **Voltage:** a full pack is four cells in a row at 4.2 volts, or 16.8. [Bestek's current manual](https://cdn.shopify.com/s/files/1/0847/2510/4888/files/bestek-pilot-manual20261127641116-7f7aafb3.pdf) says it accepts 11 to 17 volts and shuts off at 17 to 18. That leaves 0.2 volts to spare.
+- **Check the label when it arrives:** an [older manual](https://www.notice-facile.com/en/manual/2128976/bestek+mrz3011hu) for the same model number says it shuts off at 15 to 16 volts, and old stock could still be on sale. The label or manual has to say 17.
+- **Power:** a pure sine wave, rated for 300 W nonstop. The Mac draws 70 W at most.
+- **Size:** Bestek doesn't publish one. Two sellers give 206 x 135 x 66 mm, and the older manual gives 161 x 98.5 x 57.5.
+- **Fit, at the sellers' size:** beside the Mac with about 23 mm to spare, only if the battery is built long and flat behind them, about 294 x 70 x 42 mm. It stands taller than the Mac, which leaves about 25 mm between the keys and the screen. Bestek asks for clear space around the vents without giving a distance. **Measure the real one before building the battery.**
+- **Connection:** it has a car plug and no battery clamps, so the case needs a 12-volt socket.
+- **More room on voltage:** a ready-made 12-volt lithium iron phosphate battery tops out at about 14.6 volts. See [The ready-made one](battery-safety.md#the-ready-made-one).
+
+Ruled out:
+
+- **Mean Well NTS-250P:** small enough, but [its manual](https://www.meanwell.com/Upload/PDF/NTS,NTU-E.pdf) asks for 15 cm of open space at both ends, and it can shut off from 16.2 volts.
+- **Victron Phoenix 12/250:** accepts 17 volts, but is too long at 255 mm.
+- **The Samlex and Cotek models checked:** they don't fit.
 
 ## Battery life and solar
 
@@ -17,10 +35,10 @@ Read 2026-12-31. Estimates are Claude's own and marked. Some figures given aloud
 
 | Use, with 28 cells | Mac on an inverter | Mac converted to 12 V |
 |---|---|---|
-| AI answering nonstop | 4.4 hours | 5 hours |
-| Answering about half the time | 6.5 hours | 7.5 hours |
+| AI answering nonstop | about 4 hours | 5 hours |
+| Answering about half the time | about 6 hours | 7.5 hours |
 
-Six hours of nonstop answers would take about 38 cells with an inverter, or 34 without.
+The inverter column assumes a full pack and the Bestek, which one buyer measured at 82% efficient, using 8.6 W with nothing plugged in. Six hours of nonstop answers would take about 40 cells with it, or 34 without an inverter.
 
 The solar figures are for a sunny desert climate, with about 5 hours of full-strength sun a day in December and 7.8 in May.
 
@@ -34,8 +52,8 @@ The solar figures are for a sunny desert climate, with about 5 hours of full-str
 Inside it is 14.66 x 10.24 x 6.12 inches (372 x 260 x 155 mm).
 
 - **Screen:** fits. The one checked is a 14-inch Lenovo M14d, 314 x 215 mm. The lined lid has about 356 x 244 mm.
-- **Computer and battery:** fit side by side under the keyboard. The pack needs about 140 mm of width and the Mac 127, which leaves about 89 mm for an inverter. Many are bigger than that.
-- **Closing the lid:** works with a low-profile keyboard. There is about 40 mm between the keys and the screen (estimate), so skipping the cover looks fine.
+- **Computer and battery:** fit side by side under the keyboard. The pack needs about 140 mm of width and the Mac 127, which leaves about 89 mm. That isn't enough for [the inverter](#the-inverter), which needs the battery laid out differently.
+- **Closing the lid:** works with a low-profile keyboard. There is about 40 mm between the keys and the screen (estimate), or 25 mm above [the inverter](#the-inverter), so skipping the cover looks fine.
 - **Trackpad:** a 65% keyboard is at least 305 mm wide. With the lining in, that leaves about 50 mm beside it. The space below it hasn't been measured. A small Perixx trackpad is 86 mm. The Pelican 1500 leaves about 100 mm.
 - **Weight:** about 16 pounds (estimate). The solar panel adds 4.
 

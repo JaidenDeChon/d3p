@@ -109,24 +109,26 @@ Pick something that shows the map file inside a web app. Say whether it can sear
 
 ## Hardware
 
-### W-16 Find an inverter that fits
-
-Jaiden chose [a small inverter in the case](decisions/hardware.md#hw-13-a-small-inverter-powers-the-mac-mini), and none that fits has been found yet. About 89 mm of width is left beside the battery and a Mac mini. If none fits, the choice goes back to Jaiden.
-
-- **Waits on:** nothing
-- **Done when:** one is found with its size, price and efficiency, or none exists
-
-### W-17 Price a 2 TB drive and redo the total
-
-- **Waits on:** nothing
-- **Done when:** [parts.md](hardware/parts.md) has a real price in place of the 1 TB drive
-
 ### W-18 Design the inside of the case
 
 Jaiden leads this one ([PRD-6](decisions/product.md#prd-6-jaiden-designs-the-build-claude-assists)).
 
-- **Waits on:** W-16, [Q-5](open-questions.md#q-5-where-the-trackpad-goes), and Jaiden
+- **Waits on:** W-20, [Q-5](open-questions.md#q-5-where-the-trackpad-goes), and Jaiden
 
 ### W-19 Check prices again, then buy
 
 - **Waits on:** [Q-4](open-questions.md#q-4-how-to-handle-the-budget), and Jaiden's yes to each purchase
+
+### W-20 Measure the inverter
+
+Its maker publishes no size, and older units shut off too early for a full pack. Check both on [the real one](hardware/facts.md#the-inverter) before the battery is built, because its size decides the battery's shape.
+
+- **Waits on:** buying it, which needs Jaiden's yes
+- **Done when:** the size, the 17-volt limit on the label and the space its vents need are written down
+
+## Finished
+
+Ids that are done, so they aren't used again. Write each as `- **W-1**, what it was: where the result is.`
+
+- **W-16**, find an inverter that fits: [The inverter](hardware/facts.md#the-inverter).
+- **W-17**, price a 2 TB drive and redo the total: [Parts and prices](hardware/parts.md).

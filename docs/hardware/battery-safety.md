@@ -22,4 +22,4 @@ Samsung rates its 35E cells for up to one year of storage, below 25°C (77°F) a
 
 ## The ready-made one
 
-Bioenno's 12-volt, 256 Wh lithium iron phosphate battery is $193, with protection built in. At 160 x 108 x 83 mm it should fit beside a Mac mini. It would run about 3.4 hours of nonstop AI answers, or 5 hours of mixed use (estimates). [HW-3](../decisions/hardware.md#hw-3-four-to-six-hours-on-battery) asks for 4 to 6.
+Bioenno's 12-volt, 256 Wh lithium iron phosphate battery is $193, with protection built in. At 160 x 108 x 83 mm it should fit beside a Mac mini. It would run about 3.2 hours of nonstop AI answers, or 4.5 hours of mixed use (estimates). [HW-3](../decisions/hardware.md#hw-3-four-to-six-hours-on-battery) asks for 4 to 6.
