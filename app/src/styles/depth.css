@@ -1,0 +1,153 @@
+/* Depth, matched to iOS. Each value says where it comes from:
+   [A] measured from Apple's own screenshots in the Human Interface Guidelines and developer docs, Dec 31, 2026
+   [M] measured on iOS by someone else, source in docs/interface/look.md
+   [?] not published or measured anywhere found, so chosen here
+   Glass is only for controls and what floats. Pages, cards and rows are flat, as Apple's guidelines ask. */
+
+:root {
+  --blur: blur(10px) saturate(1.6);                                         /* [M] 10 pt wide blur, saturation [?] */
+  --tint-glass: linear-gradient(rgb(255 255 255 / .73) 0 0);                /* [M] white, up to .733 */
+  /* The curve shades itself: light grey under the top edge, darkest 10 px down, clear white at the bottom. [A] */
+  --curve:
+    linear-gradient(90deg, rgb(var(--lo) / .03), transparent 8px calc(100% - 8px), rgb(var(--lo) / .03)),
+    linear-gradient(rgb(var(--lo) / .027), rgb(var(--lo) / .055) 10px, rgb(var(--lo) / .043) 24px, rgb(var(--lo) / .04) calc(100% - 16px), transparent calc(100% - 5px));
+  --lo: 0 0 0;
+  --lip: 3px; --lip-soft: .5px; --lip-top: 1; --lip-low: 1;                 /* [A] the bright lips, 2.5 pt */
+  --line-side: rgb(var(--lo) / .36); --line-end: rgb(var(--lo) / .07);      /* [A] the outline is dark at the sides, faint above and below */
+  --drop-ink: rgb(var(--lo) / .03); --drop-big: 0 8px 40px rgb(var(--lo) / .1); --drop-side: 0 0 40px rgb(var(--lo) / .08); /* [A] */
+  --picked: rgb(var(--lo) / .075);                                          /* [A] selected tab */
+  --tinted-lip: .36;                                                        /* [A] blue Done button */
+  /* The glow, in Konsta UI's shape: one wide, even fade over the same 300 ms. It was asked to be
+     a bit fainter than Konsta's, which is .5 in light and .3 in dark. */
+  --glow: .4; --glow-touch: .4; --glow-in: 300ms; --glow-out: 200ms;
+  --row: var(--tint);
+  --ring: color-mix(in srgb, var(--acc) 50%, transparent);
+}
+/* The light's tokens are worked out again on a part that is being pressed, from the numbers press.ts gives it each frame:
+   --near and --far are how much the top and bottom lips catch at this angle, --up is how high the part sits. */
+:root, :root:not([data-finish=simple], [data-theme^=contrast]) :is([data-moving], .card) {
+  --shine-top: inset 0 var(--lip) var(--lip-soft) -.5px rgb(255 255 255 / calc(var(--lip-top) * var(--near, 1)));
+  --shine-low: inset 0 calc(-1 * var(--lip)) var(--lip-soft) -.5px rgb(255 255 255 / calc(var(--lip-low) * var(--far, 1)));
+  --tinted-shine: inset 0 1.5px .5px -.5px rgb(255 255 255 / calc(var(--tinted-lip) * var(--near, 1))), inset 0 -1.5px .5px -.5px rgb(255 255 255 / calc(var(--tinted-lip) * var(--far, 1)));
+  --drop: 0 calc(8px * var(--up, 1)) calc(15px * var(--up, 1)) var(--drop-ink);
+}
+:root[data-theme=sepia] { --lo: 74 48 20; --tint-glass: linear-gradient(rgb(255 251 242 / .73) 0 0) }
+:root.dark {
+  --tint-glass: linear-gradient(rgb(255 255 255 / .1) 0 0), linear-gradient(rgb(0 0 0 / .5) 0 0);   /* [A] #1a1a1a over black */
+  /* In the dark the curve catches light at both ends and darkens toward the sides. [A] */
+  --curve:
+    linear-gradient(90deg, rgb(0 0 0 / .2), transparent 14px calc(100% - 14px), rgb(0 0 0 / .2)),
+    linear-gradient(rgb(255 255 255 / .035), transparent 10px calc(100% - 8px), rgb(255 255 255 / .04));
+  --lip: 2px; --lip-soft: 1px; --lip-top: .14; --lip-low: .1;               /* [A] .13 at both ends; the top is a touch brighter so it never reads as a dent */
+  --line-side: rgb(0 0 0 / .6); --line-end: rgb(0 0 0 / .07);               /* [M] */
+  --drop-ink: rgb(0 0 0 / .24); --drop-big: 0 8px 40px rgb(0 0 0 / .24); --drop-side: 0 0 40px rgb(0 0 0 / .24); /* [?] can't be seen on Apple's black pictures */
+  --glow: .11; --glow-touch: .17; --tinted-glow: .14;
+  --picked: rgb(255 255 255 / .09);                                         /* [A] */
+}
+
+[role=option][data-highlighted]::before { background: var(--picked) !important }
+
+/* One piece of glass */
+.glass, .b-outline { background: var(--curve), var(--tint-glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border: 0; box-shadow: var(--shine-top), var(--shine-low), var(--drop) }
+.glass:hover, .b-outline:hover { background: var(--curve), var(--tint-glass) }
+.glass:is(.menu, .sheet, .box) { border-radius: var(--r-out) }
+.glass.box { padding: var(--pad) }
+.glass:is(.menu, .sheet, .box) { box-shadow: var(--shine-top), var(--shine-low), var(--drop-big) }
+:is(.glass, .b-outline, .b-solid, .card):not(.fixed, .side, .absolute) { position: relative }
+:is(.glass, .b-outline, .b-solid, .card) { isolation: isolate }
+:is(.glass, .b-outline, .b-solid, .card)::after { content: ''; position: absolute; inset: 0; padding: .7px; border-radius: inherit; pointer-events: none; background: linear-gradient(90deg, var(--line-side), var(--line-end) min(1.375rem, 50%) max(calc(100% - 1.375rem), 50%), var(--line-side)); mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0) }
+
+/* The sidebar runs edge to edge and only casts a shadow on the page, as on iPad. [A] */
+.side.glass { inset: 0 auto var(--foot) 0; width: var(--side-width); padding: var(--pad); border-radius: 0; overflow: hidden; background: color-mix(in srgb, var(--bg) 80%, transparent); box-shadow: var(--drop-side) }
+.shell { --side-width: 16.5rem }
+.side.glass::after { display: none }
+/* On a small screen the sidebar covers the page, so pressing anywhere beside it puts it away. */
+.away { position: absolute; inset: 0 0 var(--foot); z-index: 19; background: var(--veil) }
+.closed .side.glass { box-shadow: none }
+.side [data-active]::before { background: var(--picked) !important; box-shadow: none; border-radius: 1.375rem }
+.side [aria-current], .side [data-active] { color: var(--acc) }
+.side [data-active] svg, .side [data-active] .iconify { color: var(--acc) }
+
+/* The one tinted action, lit the same way */
+.b-solid, .b-solid:hover { --glow: var(--tinted-glow, .22); --glow-touch: .22; --fill: var(--ink); background: var(--fill); box-shadow: var(--tinted-shine), var(--drop) }
+.b-solid.c-primary, .b-solid.c-primary:hover { --fill: var(--acc); color: var(--acc-ink) }
+.b-solid:disabled { opacity: 1; filter: grayscale(1) }
+.b-outline.c-primary { color: var(--acc) }
+.b-soft, .b-soft:hover { background: var(--picked); color: var(--acc) }
+.b-ghost:hover { background: var(--picked) }
+
+/* Glass never sits on glass: inside menus and search, controls are flat. */
+.glass :is(.b-outline, .b-solid:not(.c-primary)), .well .b-outline { -webkit-backdrop-filter: none; backdrop-filter: none }
+.well { background: var(--picked) }
+.well .b-outline { box-shadow: var(--shine-top), var(--shine-low), 0 2px 6px rgb(var(--lo) / .08) }
+.steps.well { -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur) }
+
+/* Places to type. On the page they are glass. Inside glass they are a flat, quiet fill, because glass never holds glass. */
+[data-slot=base]:is(input):not([role=combobox]) { min-height: 2.75rem; padding-inline: 1.125rem; border-radius: var(--r-in); background: var(--curve), var(--tint-glass); box-shadow: var(--shine-top), var(--shine-low), 0 0 0 .7px color-mix(in srgb, var(--line-side) 45%, transparent), var(--drop) }
+.glass [data-slot=base]:is(input):not([role=combobox]), .field { border-radius: var(--r-in); background: var(--picked); box-shadow: none }
+[data-slot=base]:is(input):not([role=combobox]):focus, .field:focus-within { outline: 3px solid var(--ring); outline-offset: 0 }
+.field input { border-radius: inherit } .glass .field input[data-slot=base] { padding-inline-start: 2.75rem; background: none; outline: none } /* room for its icon */
+/* Text boxes show focus on the box around them, so only everything else gets this outline. Inside a menu or the sidebar it stays on the item. */
+:focus-visible:not(input, textarea, main) { outline: 3px solid var(--ring); outline-offset: 2px }
+:is([role^=menuitem], .side a, .side button):focus-visible { outline-offset: -3px }
+.glass.box:focus-within { outline: 3px solid var(--ring); outline-offset: 0 }
+
+/* The glow and the press belong to everything a person can press. press.ts finds those parts by what they are, so
+   nothing here names a button, a row or a menu item, and new ones need no styles of their own. */
+[data-glows] { isolation: isolate }
+.glow { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; opacity: 0; transition: opacity var(--glow-out) linear }
+.glow.over { z-index: 1 }
+.glow i { position: absolute; left: 0; top: 0; border-radius: 50%; background: radial-gradient(closest-side, rgb(255 255 255 / var(--shown, var(--glow))), transparent); transition: scale var(--glow-in) cubic-bezier(.2, .8, .2, 1) }
+.glow[data-lit] { opacity: 1; transition-duration: var(--glow-in) }
+.glow[data-lit=touch] i { --shown: var(--glow-touch); scale: 1.6 } /* a touch ripples outward */
+button, a, [role=option], [role^=menuitem] { -webkit-tap-highlight-color: transparent }
+/* The face itself gets lighter or darker as it turns. press.ts works out how much. */
+.plane { position: absolute; inset: 0; z-index: -1; pointer-events: none }
+:root [data-moving] { transition-property: color, background-color, opacity, left, top !important; isolation: isolate }
+:root [data-pressed] { z-index: 2 }
+:where([data-pressed]:not(a[href]:not([data-slot], .skip))) { background-color: var(--picked) }
+.article a { border-radius: .3em } /* for the focus ring; links never get a fill */
+.web-dot { border-radius: 1.25rem }
+
+/* The old page fades away while the thing you pressed is still springing back. */
+.page-leave-active { transition: opacity 120ms linear 120ms; pointer-events: none } .page-leave-to { opacity: 0 }
+.page-enter-active { transition: opacity 120ms linear 120ms } .page-enter-from { opacity: 0 }
+
+/* Cards catch light too, but the same strength on something this big is jarring, so they get a plain fill and a fraction
+   of the edge, outline, shadow and glow. Rows, pages and reading text stay flat. */
+.shelves { gap: 1rem }
+.card { --lip: 1.5px; --lip-top: .8; --lip-low: .4; --line-side: rgb(var(--lo) / .1); --line-end: rgb(var(--lo) / .06); --glow: .3; --glow-touch: .3; background: var(--solid); box-shadow: var(--shine-top), var(--shine-low), 0 calc(2px * var(--up, 1)) calc(8px * var(--up, 1)) rgb(var(--lo) / .035) }
+.dark .card { --lip: 1px; --lip-top: .07; --lip-low: .03; --line-side: rgb(0 0 0 / .2); --line-end: rgb(0 0 0 / .1); --glow: .06; --glow-touch: .09 }
+.tile { display: inline-grid; place-items: center; flex: none; border-radius: 50%; color: #fff; background: var(--tile) }
+.bubble { background: var(--acc); color: var(--acc-ink); padding-inline: 1.125rem }
+[role=switch] { min-height: 0 } [role=switch] [data-slot=thumb] { background: #fff }
+.foot { background: var(--bg); border-top: 1px solid var(--line) }
+.web-dot { transition: left var(--move), top var(--move) }
+.web-dot span { background: color-mix(in srgb, var(--bg) 78%, transparent) }
+
+/* The header, measured from the Messages screenshots: what scrolls under it stays visible as soft color,
+   and it ends in one hairline. The blur sits on its own layer so the glass buttons can still blur too. */
+.top { --band-tint: rgb(255 255 255 / .74); --band-line: rgb(0 0 0 / .1); background: none; -webkit-mask: none; mask: none; -webkit-backdrop-filter: none; backdrop-filter: none; border: 0 }
+.top::before { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--band-tint); border-bottom: 1px solid var(--band-line); -webkit-backdrop-filter: blur(10px) saturate(1.5); backdrop-filter: blur(10px) saturate(1.5) }
+:root[data-theme=sepia] .top { --band-tint: color-mix(in srgb, var(--bg) 74%, transparent); --band-line: rgb(var(--lo) / .14) }
+:root.dark .top { --band-tint: rgb(37 37 37 / .74); --band-line: rgb(255 255 255 / .1) }
+:root[data-theme=oled] .top { --band-tint: rgb(16 16 16 / .74) }
+
+.menu[data-state], .sheet[data-state] { animation-duration: 300ms !important }
+.fresh { animation: rise 300ms cubic-bezier(.2, .8, .2, 1) }
+@keyframes rise { from { opacity: 0; transform: translateY(1.25rem) } }
+
+/* The simple look keeps the shapes, and drops the light, shadow, blur and glow. */
+:root[data-finish=simple] { --blur: none; --curve: linear-gradient(transparent 0 0); --tint-glass: linear-gradient(var(--solid) 0 0); --picked: var(--tint); --tinted-shine: 0 0 transparent; --drop: 0 0 transparent; --drop-big: 0 0 transparent; --drop-side: 1px 0 var(--line); --shine-top: inset 0 0 0 1px var(--line); --shine-low: 0 0 transparent; --line-side: transparent; --line-end: transparent }
+:root[data-finish=simple] :is(.glow, .plane), :root[data-finish=simple] :is(.glass, .b-outline, .b-solid, .card)::after { display: none }
+:root[data-finish=simple] .card { box-shadow: var(--shine-top) }
+:root[data-finish=simple] .side.glass { background: var(--solid) }
+:root[data-finish=simple] .top::before { background: var(--bg); -webkit-backdrop-filter: none; backdrop-filter: none }
+:root[data-finish=simple] :is(.b-outline, .glass):is(button, a)[data-pressed] { --tint-glass: linear-gradient(var(--tint) 0 0) }
+:root[data-theme^=contrast] { --ring: var(--acc); --shine-top: inset 0 0 0 2px var(--line); --drop-side: 2px 0 var(--line) }
+:root[data-theme^=contrast] :is(.card, .field, .glass [data-slot=base]:is(input)) { box-shadow: inset 0 0 0 2px var(--line) }
+:root[data-theme^=contrast] .top::before { background: var(--bg); border-bottom: 2px solid var(--line) }
+:root[data-theme^=contrast] .b-soft { box-shadow: inset 0 0 0 4px var(--line) }
+:root[data-theme^=contrast] .tile { background: var(--ink); color: var(--bg) } :root[data-theme^=contrast] .tile:has(path[fill=currentColor]) { background: var(--aid); color: #fff }
+:root[data-theme^=contrast] .foot { border-top: 2px solid var(--line) }
+@media (prefers-reduced-motion: reduce) { .fresh { animation: none } }

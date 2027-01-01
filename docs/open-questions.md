@@ -19,6 +19,8 @@ It is a new app ([PRD-7](decisions/product.md#prd-7-one-new-app-that-combines-ev
 
 **Our pick:** start the reader, sidebar and Command K search from Pretty Wiki's, and leave Pretty Wiki a separate app. Answering questions is a different part, see [P-22](proposals.md#p-22-the-parts-underneath).
 
+Nothing has been taken from Pretty Wiki so far. The app's first version has its own reader, sidebar and search, so this is now about which of Pretty Wiki's parts, if any, are worth bringing over.
+
 ## Q-7 Buy a 2 TB drive
 
 The planned library needs 1,019 GiB (1.09 TB) with its index files. 1 TB is too small, and 2 TB leaves about 825 GiB free. AI models aren't counted. A 2 TB Kingston XS1000 was $349.50 on 2026-12-31 ([Parts and prices](hardware/parts.md)). It is counted in the $1,530 for the parts.

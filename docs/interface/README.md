@@ -2,12 +2,19 @@
 
 The app: a full-screen web app in Vue for asking questions, reading the library and searching both.
 
-**Status, 2026-12-31:** the direction is decided. Four working samples of one chat exist. No app code yet. The app will be built on Nuxt UI ([UI-28](../decisions/interface.md#ui-28-nuxt-ui-made-to-feel-like-swiftui)). The next step is the screens, [W-1](../work-items.md#w-1-finish-the-screens).
+**Status, 2026-12-31:** the look is approved ([UI-30](../decisions/interface.md#ui-30-the-look-is-approved)) and the first version of the app is in [`app/`](../../app/README.md).
+
+**What works:** asking with sources, reading, one search, shelves and collections, linked pages, favorites with folders, kept chats, people with PINs, six themes, text size and the simple look.
+
+**What doesn't yet:** the terminal, diagrams in answers, offline maps, PhET simulations, and a page layout of its own for each shelf ([UI-35](../decisions/interface.md#ui-35-each-shelfs-page-fits-what-is-on-it)).
+
+**What hasn't been checked:** it has only run on a tiny test library and a 100-page Wikipedia, with a stand-in for the model. It hasn't been seen in a real browser.
 
 | Page | What's in it |
 |---|---|
 | [Interface decisions](../decisions/interface.md) | What Jaiden decided |
 | [Interface proposals](../proposals.md#interface) | What Claude suggested on top |
+| [The look](look.md) | Where the glass, light and movement come from |
 | [Design system](design-system.md) | BuilderKit, Apple's guidelines, and the four samples compared |
 | [Software compared](software-compared.md) | Pretty Wiki, and other offline AI apps |
 | [Models](../models.md) | What runs behind it |

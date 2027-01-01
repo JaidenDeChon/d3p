@@ -6,6 +6,8 @@ Bigger choices, with options to pick from, are in [open-questions.md](open-quest
 
 ## Interface
 
+The app's first version is built with P-1 to P-3, P-5 to P-7, P-9, P-12 and P-25, so there is something to judge. They are still proposals.
+
 ### P-1 A person can still choose the model
 
 The app picks by default ([UI-5](decisions/interface.md#ui-5-automatic-model-choosing)), and someone who wants another can switch.
@@ -116,6 +118,8 @@ It's the safest choice, but the one looked at runs about 3.2 hours of nonstop an
 Wire the 12-volt input so a dead pack doesn't stop it.
 
 ## Building the app
+
+The first version uses both of these. They are still proposals, and can be changed.
 
 ### P-22 The parts underneath
 

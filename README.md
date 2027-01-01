@@ -4,6 +4,7 @@ Digital doomsday prep: local AI models, Wikipedia and a reference library, all i
 
 | Folder | What it is |
 |---|---|
+| `app/` | The app: ask the local AI, and read and search the library. |
 | `library-search/` | Submodule. Searches offline Kiwix `.zim` collections so a model can answer from them and cite its sources. |
 | `docs/` | The plans: vision, decisions, proposals, open questions, work items, and a folder each for the interface, library and hardware. |
 | `library-tools/` | The list of library sources, and tools that add up drive space, build a studies shelf and index links between articles. |
